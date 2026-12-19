@@ -1,5 +1,5 @@
 """Merge FotMob team calendars into one calendar (matches.ics)."""
-import re, sys, urllib.request, datetime
+import re, sys, os, json, urllib.request, datetime
 
 TEAMS = {
     "الاتحاد": 8577,
@@ -44,6 +44,81 @@ COMP_AR = {
     "Gulf Cup": "كأس الخليج", "Arabian Gulf Cup": "كأس الخليج",
     "FIFA Arab Cup": "كأس العرب", "Arab Cup": "كأس العرب", "Finalissima": "الفيناليسيما",
 }
+
+# Level 1: default broadcaster in Saudi Arabia by competition (verified Dec 2026)
+NET = [
+    ("Saudi Pro League", "ثمانية"), ("King's Cup", "ثمانية"), ("Saudi Super Cup", "ثمانية"),
+    ("Premier League", "beIN SPORTS"), ("FA Cup", "beIN SPORTS"), ("EFL Cup", "beIN SPORTS"),
+    ("Community Shield", "beIN SPORTS"), ("LaLiga", "beIN SPORTS"),
+    ("Champions League", "beIN SPORTS"), ("Europa League", "beIN SPORTS"),
+    ("Conference League", "beIN SPORTS"), ("Serie A", "STARZPLAY"),
+]
+def network(comp):
+    if comp.startswith("AFC"):
+        return ""
+    for k, v in NET:
+        if comp.startswith(k):
+            return v
+    return ""
+
+# Level 2: exact channel from yallakora match center (Cairo time)
+ALIASES = {
+    "الاتحاد": ["الاتحاد", "اتحاد جده"], "مان سيتي": ["مانشستر سيتي"],
+    "آرسنال": ["ارسنال"], "ليفربول": ["ليفربول"], "تشيلسي": ["تشيلسي"],
+    "مان يونايتد": ["مانشستر يونايتد"], "توتنهام": ["توتنهام"], "برشلونه": ["برشلونه"],
+    "برشلونة": ["برشلونه"], "يوفنتوس": ["يوفنتوس"], "إنتر": ["انتر"], "ميلان": ["ميلان"],
+    "السعودية": ["السعوديه", "المنتخب السعودي"], "البرازيل": ["البرازيل"],
+    "الأرجنتين": ["الارجنتين"], "فرنسا": ["فرنسا"], "إنجلترا": ["انجلترا"],
+    "إسبانيا": ["اسبانيا"], "ألمانيا": ["المانيا"], "البرتغال": ["البرتغال"],
+    "إيطاليا": ["ايطاليا"], "هولندا": ["هولندا"], "بلجيكا": ["بلجيكا"], "كرواتيا": ["كرواتيا"],
+}
+def norm(t):
+    t = re.sub(r"[\u064B-\u0652\u0640]", "", t or "")
+    t = re.sub("[أإآ]", "ا", t).replace("ة", "ه").replace("ى", "ي")
+    return " ".join(t.split())
+def team_match(name, team):
+    n = norm(name)
+    for a in ALIASES.get(team, []):
+        if n == a:
+            return True
+        toks = n.split()
+        if a in toks or n.startswith(a + " "):
+            if a == "ميلان" and "انتر" in n:
+                continue
+            if a == "الاتحاد" and n != "الاتحاد" and "جده" not in n:
+                continue
+            return True
+    return False
+
+_yk_cache = {}
+def yallakora(day):
+    if day in _yk_cache:
+        return _yk_cache[day]
+    rows = []
+    try:
+        html = fetch("https://www.yallakora.com/match-center/?date=" + day.strftime("%m/%d/%Y"))
+        for blk in re.split(r'class="item [^"]*liItem', html)[1:]:
+            ch = re.search(r'class="channel[^"]*">\s*([^<]*?)\s*<', blk)
+            names = re.findall(r'class="teams team[AB]">.*?<p>\s*([^<]*?)\s*</p>', blk, re.S)
+            tm = re.search(r'class="time">\s*(\d{1,2}:\d{2})', blk)
+            if len(names) == 2 and tm:
+                rows.append((names[0], names[1], tm.group(1), (ch.group(1) if ch else "").strip()))
+    except Exception as e:
+        print("yallakora failed", day, e)
+    _yk_cache[day] = rows
+    return rows
+
+def find_channel(team, start_utc):
+    for off in (2, 3):  # Cairo winter / summer time
+        local = start_utc + datetime.timedelta(hours=off)
+        for a, b, tm, ch in yallakora(local.date()):
+            if not ch or not (team_match(a, team) or team_match(b, team)):
+                continue
+            h, m = map(int, tm.split(":"))
+            if abs((local.hour * 60 + local.minute) - (h * 60 + m)) <= 20:
+                return ch
+    return ""
+
 URL = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
 
 def fetch(url):
@@ -66,6 +141,14 @@ def field(ev, name):
     return m.group(1).strip() if m else ""
 
 events, seen, report = [], set(), []
+CH = {}  # exact channels found earlier, recovered from the previous matches.ics
+if os.path.exists("matches.ics"):
+    for old in re.findall(r"BEGIN:VEVENT.*?END:VEVENT", open("matches.ics", encoding="utf-8").read(), re.S):
+        mid = re.search(r"/match/(\d+)", old)
+        tv = re.search(r"📺 ([^|\r\n]*\d)\s*$", field(unfold(old), "SUMMARY"))
+        if mid and tv:
+            CH[mid.group(1)] = tv.group(1).strip()
+now_utc = datetime.datetime.utcnow()
 for team, tid in TEAMS.items():
     try:
         text = unfold(fetch(URL.format(tid)))
@@ -89,12 +172,23 @@ for team, tid in TEAMS.items():
             continue
         seen.add(key)
         ev = re.sub(r"BEGIN:VALARM.*?END:VALARM\n?", "", ev, flags=re.S)  # no 15-min alerts
+        try:
+            st = datetime.datetime.strptime(start[:15], "%Y%m%dT%H%M%S")
+        except ValueError:
+            st = None
+        if st and now_utc - datetime.timedelta(hours=3) <= st <= now_utc + datetime.timedelta(days=3):
+            got = find_channel(team, st)
+            if got:
+                CH[key] = got
+        tv = CH.get(key) or network(comp)
         if comp:
             ar = COMP_AR.get(comp)
             if ar is None:  # e.g. "World Cup Grp. H", "UEFA Nations League A Grp. 1"
                 base = max((k for k in COMP_AR if comp.startswith(k)), key=len, default=None)
                 ar = COMP_AR[base] if base else comp
             ev = re.sub(r"^(SUMMARY:.*)$", lambda mm: mm.group(1) + " | " + ar, ev, count=1, flags=re.M)
+        if tv:
+            ev = re.sub(r"^(SUMMARY:.*)$", lambda mm: mm.group(1) + " | 📺 " + tv, ev, count=1, flags=re.M)
         events.append((start, ev))
         added += 1
     report.append(f"{team}: {len(evs)} matches ({added} new)\n  " + "\n  ".join(f"{c or '?'}: {n}" for c, n in sorted(comps.items(), key=lambda x: -x[1])))
@@ -108,5 +202,5 @@ out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mo7tas//football//AR",
 out += [ev for _, ev in events]
 out.append("END:VCALENDAR")
 open("matches.ics", "w", encoding="utf-8", newline="\r\n").write("\n".join(out) + "\n")
-open("report.txt", "w", encoding="utf-8").write(f"updated {now}\ntotal {len(events)}\n\n" + "\n\n".join(report) + "\n\nSAMPLE:\n" + (events[-1][1] if events else ""))
+open("report.txt", "w", encoding="utf-8").write(f"updated {now}\ntotal {len(events)}\n\n" + "\n\n".join(report) + "\n\nCHANNELS: " + json.dumps(CH, ensure_ascii=False) + "\n\nSAMPLE:\n" + (events[-1][1] if events else ""))
 print(f"OK {len(events)} matches")
