@@ -37,6 +37,7 @@ COMP_AR = {
     "Friendlies": "ودية دولية", "International Friendlies": "ودية دولية",
     "UEFA Nations League A": "دوري الأمم الأوروبية", "Nations League": "دوري الأمم الأوروبية",
     "UEFA Nations League": "دوري الأمم الأوروبية",
+    "UEFA Nations League A Championship Playoff": "دوري الأمم الأوروبية - الأدوار الإقصائية",
     "EURO": "كأس أمم أوروبا", "Euro": "كأس أمم أوروبا",
     "EURO Qualification": "تصفيات كأس أمم أوروبا", "Euro Qualification": "تصفيات كأس أمم أوروبا",
     "Copa America": "كوبا أمريكا", "AFC Asian Cup": "كأس آسيا", "Asian Cup": "كأس آسيا",
@@ -89,7 +90,10 @@ for team, tid in TEAMS.items():
         seen.add(key)
         ev = re.sub(r"BEGIN:VALARM.*?END:VALARM\n?", "", ev, flags=re.S)  # no 15-min alerts
         if comp:
-            ar = COMP_AR.get(comp, comp)
+            ar = COMP_AR.get(comp)
+            if ar is None:  # e.g. "World Cup Grp. H", "UEFA Nations League A Grp. 1"
+                base = max((k for k in COMP_AR if comp.startswith(k)), key=len, default=None)
+                ar = COMP_AR[base] if base else comp
             ev = re.sub(r"^(SUMMARY:.*)$", lambda mm: mm.group(1) + " | " + ar, ev, count=1, flags=re.M)
         events.append((start, ev))
         added += 1
