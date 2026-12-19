@@ -230,3 +230,51 @@ out.append("END:VCALENDAR")
 open("matches.ics", "w", encoding="utf-8", newline="\r\n").write("\n".join(out) + "\n")
 open("report.txt", "w", encoding="utf-8").write(f"updated {now}\ntotal {len(events)}\n\n" + "\n\n".join(report) + "\n\nCHANNELS: " + json.dumps(CH, ensure_ascii=False) + "\n\nSAMPLE:\n" + (events[-1][1] if events else ""))
 print(f"OK {len(events)} matches")
+
+# ---------------- Anime episodes calendar (anime.ics) ----------------
+ANIME = {21: "ون بيس", 195604: "بلاك كلوفر"}   # AniList media IDs → Arabic name
+ANILIST_USER = "Mo7tas"                          # shows in his AniList "Watching" list are added too
+
+def anilist(query, variables=None):
+    req = urllib.request.Request("https://graphql.anilist.co",
+        data=json.dumps({"query": query, "variables": variables or {}}).encode(),
+        headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode())["data"]
+
+try:
+    ids = dict(ANIME)
+    try:
+        lists = anilist('query($u:String){MediaListCollection(userName:$u,type:ANIME,status:CURRENT){lists{entries{media{id title{english romaji}}}}}}',
+                        {"u": ANILIST_USER})["MediaListCollection"]["lists"]
+        for l in lists:
+            for e in l["entries"]:
+                m = e["media"]
+                ids.setdefault(m["id"], m["title"]["english"] or m["title"]["romaji"])
+    except Exception as e:
+        print("anilist list failed", e)
+    since = int((datetime.datetime.utcnow() - datetime.timedelta(days=30)).replace(tzinfo=datetime.timezone.utc).timestamp())
+    nodes = []
+    for page in range(1, 4):
+        d = anilist('query($ids:[Int],$t:Int,$p:Int){Page(page:$p,perPage:50){pageInfo{hasNextPage} airingSchedules(mediaId_in:$ids,airingAt_greater:$t,sort:TIME){id episode airingAt mediaId media{episodes siteUrl}}}}',
+                    {"ids": list(ids), "t": since, "p": page})["Page"]
+        nodes += d["airingSchedules"]
+        if not d["pageInfo"]["hasNextPage"]:
+            break
+    out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mo7tas//anime//AR", "CALSCALE:GREGORIAN",
+           "METHOD:PUBLISH", "X-WR-CALNAME:📺 الأنمي", "X-WR-TIMEZONE:Asia/Riyadh",
+           "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"]
+    stamp = datetime.datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
+    for n in nodes:
+        st = datetime.datetime.utcfromtimestamp(n["airingAt"])
+        last = n["media"].get("episodes")
+        title = f"📺 {ids[n['mediaId']]} - الحلقة {n['episode']}" + (" (الأخيرة)" if last and n["episode"] == last else "")
+        out += ["BEGIN:VEVENT", f"UID:anilist-{n['id']}@mo7tas", f"DTSTAMP:{stamp}",
+                "DTSTART:" + st.strftime("%Y%m%dT%H%M%SZ"),
+                "DTEND:" + (st + datetime.timedelta(minutes=25)).strftime("%Y%m%dT%H%M%SZ"),
+                "SUMMARY:" + title, "URL:" + (n["media"].get("siteUrl") or ""), "TRANSP:TRANSPARENT", "END:VEVENT"]
+    out.append("END:VCALENDAR")
+    open("anime.ics", "w", encoding="utf-8", newline="\r\n").write("\n".join(out) + "\n")
+    print(f"anime OK {len(nodes)} episodes, shows: {ids}")
+except Exception as e:
+    print("anime failed", e)
