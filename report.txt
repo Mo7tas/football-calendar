@@ -1,4 +1,4 @@
-updated 20261219T154203Z
+updated 20261219T154312Z
 total 713
 
 الاتحاد: 46 matches (46 new)
@@ -161,11 +161,11 @@ BEGIN:VEVENT
 CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/5498692\nAsian Cup Grp. A
 DTEND:20280102T190000Z
-DTSTAMP:20261219T091924Z
+DTSTAMP:20261219T154311Z
 DTSTART:20280102T170000Z
 LOCATION:King Abdullah Sports City
 SEQUENCE:0
-SUMMARY:🇸🇦 Saudi Arabia - 🇰🇼 Kuwait | Asian Cup Grp. A
+SUMMARY:🇸🇦 Saudi Arabia - 🇰🇼 Kuwait | كأس آسيا
 TRANSP:TRANSPARENT
 UID:5498692-7795@fotmob.com
 URL:https://www.fotmob.com/match/5498692
