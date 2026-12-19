@@ -108,7 +108,33 @@ def yallakora(day):
     _yk_cache[day] = rows
     return rows
 
+_ko_cache = {}
+def kooora(day):
+    if day in _ko_cache:
+        return _ko_cache[day]
+    rows = []
+    try:
+        html = fetch("https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/"
+                     "%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/"
+                     + day.isoformat())
+        for blk in html.split('class="fco-match-list-item')[1:]:
+            names = re.findall(r'fco-team-name fco-full-name">([^<]*)<', blk)
+            tm = re.search(r'dateTime="(\d{4}-\d\d-\d\dT\d\d:\d\d)', blk)
+            tvs = re.findall(r'fco-tv-channel__name">([^<]*)<', blk)
+            if len(names) >= 2 and tm and tvs:
+                rows.append((names[0], names[1], datetime.datetime.strptime(tm.group(1), "%Y-%m-%dT%H:%M"),
+                             " / ".join(dict.fromkeys(t.strip() for t in tvs))))
+    except Exception as e:
+        print("kooora failed", day, e)
+    _ko_cache[day] = rows
+    return rows
+
 def find_channel(team, start_utc):
+    days = {(start_utc + datetime.timedelta(hours=3)).date(), start_utc.date()}
+    for day in days:
+        for a, b, st, ch in kooora(day):
+            if abs((st - start_utc).total_seconds()) <= 900 and (team_match(a, team) or team_match(b, team)):
+                return ch.replace("Thmanyah", "ثمانية")
     for off in (2, 3):  # Cairo winter / summer time
         local = start_utc + datetime.timedelta(hours=off)
         for a, b, tm, ch in yallakora(local.date()):
