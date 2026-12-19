@@ -7,6 +7,11 @@ TEAMS = {
     "تشيلسي": 8455, "مان يونايتد": 10260, "توتنهام": 8586,
     "برشلونة": 8634,
     "يوفنتوس": 9885, "إنتر": 8636, "ميلان": 8564,
+    # national teams
+    "السعودية": 7795, "البرازيل": 8256, "الأرجنتين": 6706,
+    "فرنسا": 6723, "إنجلترا": 8491, "إسبانيا": 6720, "ألمانيا": 8570,
+    "البرتغال": 8361, "إيطاليا": 8204, "هولندا": 6708, "بلجيكا": 8263,
+    "كرواتيا": 10155,
 }
 COMP_AR = {
     "Saudi Pro League": "الدوري السعودي", "King's Cup": "كأس الملك",
@@ -24,10 +29,30 @@ COMP_AR = {
     "Champions League": "دوري أبطال أوروبا", "Europa League": "الدوري الأوروبي",
     "Conference League": "دوري المؤتمر", "UEFA Super Cup": "السوبر الأوروبي",
     "FIFA Club World Cup": "كأس العالم للأندية", "Club Friendlies": "ودية",
+    "AFC Champions League Elite Qualification": "تصفيات دوري أبطال آسيا",
+    "World Cup": "كأس العالم", "FIFA World Cup": "كأس العالم",
+    "World Cup Qualification AFC": "تصفيات كأس العالم - آسيا",
+    "World Cup Qualification UEFA": "تصفيات كأس العالم - أوروبا",
+    "World Cup Qualification CONMEBOL": "تصفيات كأس العالم - أمريكا الجنوبية",
+    "Friendlies": "ودية دولية", "International Friendlies": "ودية دولية",
+    "UEFA Nations League A": "دوري الأمم الأوروبية", "Nations League": "دوري الأمم الأوروبية",
+    "UEFA Nations League": "دوري الأمم الأوروبية",
+    "EURO": "كأس أمم أوروبا", "Euro": "كأس أمم أوروبا",
+    "EURO Qualification": "تصفيات كأس أمم أوروبا", "Euro Qualification": "تصفيات كأس أمم أوروبا",
+    "Copa America": "كوبا أمريكا", "AFC Asian Cup": "كأس آسيا", "Asian Cup": "كأس آسيا",
+    "Gulf Cup": "كأس الخليج", "Arabian Gulf Cup": "كأس الخليج",
+    "FIFA Arab Cup": "كأس العرب", "Arab Cup": "كأس العرب", "Finalissima": "الفيناليسيما",
 }
 URL = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
 
 def fetch(url):
+    try:
+        return _fetch(url)
+    except Exception:
+        import time; time.sleep(10)
+        return _fetch(url)
+
+def _fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8", "replace")
