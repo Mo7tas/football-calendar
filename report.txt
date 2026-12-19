@@ -1,5 +1,5 @@
-updated 20261219T153129Z
-total 527
+updated 20261219T154203Z
+total 713
 
 الاتحاد: 46 matches (46 new)
   Saudi Pro League: 34
@@ -76,17 +76,97 @@ total 527
   Club Friendlies: 4
   Coppa Italia: 1
 
+السعودية: 18 matches (18 new)
+  Friendlies: 7
+  World Cup Grp. H: 3
+  Gulf Cup Grp. A: 3
+  Asian Cup Grp. A: 3
+  Gulf Cup: 2
+
+البرازيل: 14 matches (14 new)
+  Friendlies: 9
+  World Cup Grp. C: 3
+  World Cup: 2
+
+الأرجنتين: 17 matches (17 new)
+  Friendlies: 9
+  World Cup: 5
+  World Cup Grp. J: 3
+
+فرنسا: 20 matches (19 new)
+  UEFA Nations League A Grp. 1: 6
+  World Cup: 5
+  Friendlies: 4
+  World Cup Grp. I: 3
+  UEFA Nations League A Championship Playoff: 2
+
+إنجلترا: 20 matches (18 new)
+  UEFA Nations League A Grp. 3: 6
+  World Cup: 5
+  Friendlies: 4
+  World Cup Grp. L: 3
+  UEFA Nations League A Championship Playoff: 2
+
+إسبانيا: 20 matches (13 new)
+  UEFA Nations League A Grp. 3: 6
+  World Cup: 5
+  Friendlies: 4
+  World Cup Grp. H: 3
+  UEFA Nations League A Championship Playoff: 2
+
+ألمانيا: 16 matches (16 new)
+  UEFA Nations League A Grp. 2: 6
+  Friendlies: 4
+  World Cup Grp. E: 3
+  UEFA Nations League A Championship Playoff: 2
+  World Cup: 1
+
+البرتغال: 17 matches (16 new)
+  UEFA Nations League A Grp. 4: 6
+  Friendlies: 4
+  World Cup Grp. K: 3
+  World Cup: 2
+  UEFA Nations League A Championship Playoff: 2
+
+إيطاليا: 18 matches (16 new)
+  EURO Qualification Grp. K: 8
+  UEFA Nations League A Grp. 1: 6
+  World Cup Qualification UEFA 2nd Round: 2
+  Friendlies: 2
+
+هولندا: 16 matches (12 new)
+  UEFA Nations League A Grp. 2: 6
+  Friendlies: 4
+  World Cup Grp. F: 3
+  UEFA Nations League A Championship Playoff: 2
+  World Cup: 1
+
+بلجيكا: 18 matches (11 new)
+  UEFA Nations League A Grp. 1: 6
+  Friendlies: 4
+  World Cup Grp. G: 3
+  World Cup: 3
+  UEFA Nations League A Championship Playoff: 2
+
+كرواتيا: 24 matches (16 new)
+  EURO Qualification Grp. L: 8
+  UEFA Nations League A Grp. 3: 6
+  Friendlies: 4
+  World Cup Grp. L: 3
+  UEFA Nations League A Qualification: 2
+  World Cup: 1
+
 SAMPLE:
 BEGIN:VEVENT
 CLASS:PUBLIC
-DESCRIPTION:https://www.fotmob.com/match/5750019\nSerie A
-DTEND:20270530T183000Z
-DTSTAMP:20261219T021744Z
-DTSTART:20270530T163000Z
-LOCATION:Stadio Mapei - Citta del Tricolore
+DESCRIPTION:https://www.fotmob.com/match/5498692\nAsian Cup Grp. A
+DTEND:20280102T190000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20280102T170000Z
+LOCATION:King Abdullah Sports City
 SEQUENCE:0
-SUMMARY:⚽️ Sassuolo - Inter | الدوري الإيطالي
+SUMMARY:🇸🇦 Saudi Arabia - 🇰🇼 Kuwait | Asian Cup Grp. A
 TRANSP:TRANSPARENT
-UID:5750019-8636@fotmob.com
-URL:https://www.fotmob.com/match/5750019
+UID:5498692-7795@fotmob.com
+URL:https://www.fotmob.com/match/5498692
 END:VEVENT

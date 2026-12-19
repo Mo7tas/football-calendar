@@ -9,6 +9,1279 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5067287\nWorld Cup Qualification UEFA 2nd Round
+DTEND:20260326T214500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20260326T194500Z
+LOCATION:New Balance Arena\, Viale Giulio Cesare 18\, Bergamo\, ITA
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - Northern Ireland  (2-0) | World Cup Qualification UEFA 2nd Round
+TRANSP:TRANSPARENT
+UID:5067287-8204@fotmob.com
+URL:https://www.fotmob.com/match/5067287
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5089476\nFriendlies
+DTEND:20260326T220000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260326T200000Z
+LOCATION:Gillette Stadium\, 1388 One Patriot Place\, Foxborough\, Massachusetts\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇫🇷 France  (1-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5089476-8256@fotmob.com
+URL:https://www.fotmob.com/match/5089476
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5147840\nFriendlies
+DTEND:20260327T013000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260326T233000Z
+LOCATION:Camping World Stadium\, 1610 West Church Street\, Orlando\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇨🇴 Colombia - 🇭🇷 Croatia  (1-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5147840-10155@fotmob.com
+URL:https://www.fotmob.com/match/5147840
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5267632\nFriendlies
+DTEND:20260327T193000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260327T173000Z
+LOCATION:Alinma Bank Stadium at King Abdullah Sport City\, Jeddah\, KSA
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇪🇬 Egypt  (0-4) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5267632-7795@fotmob.com
+URL:https://www.fotmob.com/match/5267632
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5098972\nFriendlies
+DTEND:20260327T214500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260327T194500Z
+LOCATION:St. Jakob-Park\, Sankt Jakob-Strasse 395\, Basel\, SUI
+SEQUENCE:0
+SUMMARY:🇨🇭 Switzerland - 🇩🇪 Germany  (3-4) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5098972-8570@fotmob.com
+URL:https://www.fotmob.com/match/5098972
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5110541\nFriendlies
+DTEND:20260327T214500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260327T194500Z
+LOCATION:Johan Cruijff ArenA\, ArenA Boulevard 1\, Amsterdam\, NED
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇳🇴 Norway  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5110541-6708@fotmob.com
+URL:https://www.fotmob.com/match/5110541
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5124809\nFriendlies
+DTEND:20260327T214500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260327T194500Z
+LOCATION:Wembley Stadium\, Stadium Way\, Wembley\, Brent\, London\, ENG
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇺🇾 Uruguay  (1-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5124809-8491@fotmob.com
+URL:https://www.fotmob.com/match/5124809
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5249576\nFriendlies
+DTEND:20260327T220000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260327T200000Z
+LOCATION:Estadio de la Cerámica\, Plaza Labrador\, Villarreal\, ESP
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇷🇸 Serbia  (3-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5249576-6720@fotmob.com
+URL:https://www.fotmob.com/match/5249576
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5264689\nFriendlies
+DTEND:20260328T011500Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260327T231500Z
+LOCATION:Estadio Alberto José Armando\, Brandsen 805\, La Boca\, Ciudad de Buenos Aires\, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇲🇷 Mauritania  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5264689-6706@fotmob.com
+URL:https://www.fotmob.com/match/5264689
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5124810\nFriendlies
+DTEND:20260328T213000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260328T193000Z
+LOCATION:Mercedes-Benz Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🇺🇸 USA - 🇧🇪 Belgium  (2-5) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5124810-8263@fotmob.com
+URL:https://www.fotmob.com/match/5124810
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5083233\nFriendlies
+DTEND:20260329T030000Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260329T010000Z
+LOCATION:Estadio Banorte\, Calzada de Tlalpan 3665\, Coyoacán\, Ciudad de México\, MEX
+SEQUENCE:0
+SUMMARY:🇲🇽 Mexico - 🇵🇹 Portugal  (0-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5083233-8361@fotmob.com
+URL:https://www.fotmob.com/match/5083233
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5089478\nFriendlies
+DTEND:20260329T210000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260329T190000Z
+LOCATION:Northwest Stadium\, 1600 FedEx Way\, Landover\, Maryland\, USA
+SEQUENCE:0
+SUMMARY:🇨🇴 Colombia - 🇫🇷 France  (1-3) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5089478-6723@fotmob.com
+URL:https://www.fotmob.com/match/5089478
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5100790\nFriendlies
+DTEND:20260330T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260330T184500Z
+LOCATION:MHPArena\, Mercedesstrasse 87\, Stuttgart\, GER
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇬🇭 Ghana  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5100790-8570@fotmob.com
+URL:https://www.fotmob.com/match/5100790
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5159765\nFriendlies
+DTEND:20260331T180000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260331T160000Z
+LOCATION:TSC Arena\, Gradski park\, Bačka Topola\, SRB
+SEQUENCE:0
+SUMMARY:🇷🇸 Serbia - 🇸🇦 Saudi Arabia  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5159765-7795@fotmob.com
+URL:https://www.fotmob.com/match/5159765
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5067299\nWorld Cup Qualification UEFA 2nd Round
+DTEND:20260331T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20260331T184500Z
+LOCATION:Stadion Bilino Polje\, Bulevar Kulina Bana bb\, Zenica\, BIH
+SEQUENCE:0
+SUMMARY:🇧🇦 Bosnia and Herzegovina - 🇮🇹 Italy  (5-2) | World Cup Qualification UEFA 2nd Round
+TRANSP:TRANSPARENT
+UID:5067299-8204@fotmob.com
+URL:https://www.fotmob.com/match/5067299
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5110542\nFriendlies
+DTEND:20260331T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260331T184500Z
+LOCATION:Philips Stadion\, Frederiklaan 10\, Eindhoven\, NED
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇪🇨 Ecuador  (1-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5110542-6708@fotmob.com
+URL:https://www.fotmob.com/match/5110542
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5124812\nFriendlies
+DTEND:20260331T204500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260331T184500Z
+LOCATION:Wembley Stadium\, Stadium Way\, Wembley\, Brent\, London\, ENG
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇯🇵 Japan  (0-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5124812-8491@fotmob.com
+URL:https://www.fotmob.com/match/5124812
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5137675\nFriendlies
+DTEND:20260331T210000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260331T190000Z
+LOCATION:RCDE Stadium\, Avenida Baix Llobregat 100\, Cornella de Llobregat\, ESP
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇪🇬 Egypt  (0-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5137675-6720@fotmob.com
+URL:https://www.fotmob.com/match/5137675
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5083234\nFriendlies
+DTEND:20260401T010000Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260331T230000Z
+LOCATION:Mercedes-Benz Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🇺🇸 USA - 🇵🇹 Portugal  (0-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5083234-8361@fotmob.com
+URL:https://www.fotmob.com/match/5083234
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5266496\nFriendlies
+DTEND:20260401T013000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260331T233000Z
+LOCATION:Estadio Alberto José Armando\, Brandsen 805\, La Boca\, Ciudad de Buenos Aires\, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇿🇲 Zambia  (5-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5266496-6706@fotmob.com
+URL:https://www.fotmob.com/match/5266496
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5110104\nFriendlies
+DTEND:20260401T020000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260401T000000Z
+LOCATION:Camping World Stadium\, 1610 West Church Street\, Orlando\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇭🇷 Croatia  (3-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5110104-8256@fotmob.com
+URL:https://www.fotmob.com/match/5110104
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5124813\nFriendlies
+DTEND:20260401T030000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260401T010000Z
+LOCATION:Soldier Field\, 1410 South Museum Campus Drive\, Chicago\, Illinois\, USA
+SEQUENCE:0
+SUMMARY:🇲🇽 Mexico - 🇧🇪 Belgium  (1-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5124813-8263@fotmob.com
+URL:https://www.fotmob.com/match/5124813
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5628899\nFriendlies
+DTEND:20260531T020000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260531T000000Z
+LOCATION:Sports Illustrated Stadium\, Frank Rogers Boulevard South\, Harrison\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇪🇨 Ecuador - 🇸🇦 Saudi Arabia  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5628899-7795@fotmob.com
+URL:https://www.fotmob.com/match/5628899
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5084826\nFriendlies
+DTEND:20260531T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260531T184500Z
+LOCATION:MEWA ARENA\, Eugen-Salomon-Straße 1\, Mainz\, GER
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇫🇮 Finland  (4-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5084826-8570@fotmob.com
+URL:https://www.fotmob.com/match/5084826
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5629007\nFriendlies
+DTEND:20260531T233000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260531T213000Z
+LOCATION:Estadio Jornalista Mário Filho (Maracanã)\, Rua Professor Eurico Rabelo\, Maracanã\, Rio de Janeiro\, Rio de Janeiro\, BRA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇵🇦 Panama  (6-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5629007-8256@fotmob.com
+URL:https://www.fotmob.com/match/5629007
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5147839\nFriendlies
+DTEND:20260602T180000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260602T160000Z
+LOCATION:Stadion HNK Rijeka\, Rujevica ulica 6B\, Rijeka\, CRO
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇧🇪 Belgium  (0-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5147839-8263@fotmob.com
+URL:https://www.fotmob.com/match/5147839
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5212021\nFriendlies
+DTEND:20260603T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260603T184500Z
+LOCATION:Stadion Feijenoord\, Van Zandvlietplein 1\, Rotterdam\, NED
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇩🇿 Algeria  (0-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5212021-6708@fotmob.com
+URL:https://www.fotmob.com/match/5212021
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5477265\nFriendlies
+DTEND:20260603T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20260603T184500Z
+LOCATION:Stade de Luxembourg\, E25\, Lëtzebuerg (Luxembourg)\, LUX
+SEQUENCE:0
+SUMMARY:🇱🇺 Luxembourg - 🇮🇹 Italy  (0-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5477265-8204@fotmob.com
+URL:https://www.fotmob.com/match/5477265
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5451161\nFriendlies
+DTEND:20260604T210000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260604T190000Z
+LOCATION:Estadio Abanca-Riazor\, Calle Manuel Murguía\, A Coruña (La Coruña)\, ESP
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇮🇶 Iraq  (1-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5451161-6720@fotmob.com
+URL:https://www.fotmob.com/match/5451161
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5246832\nFriendlies
+DTEND:20260604T211000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260604T191000Z
+LOCATION:Stade de la Beaujoire - Louis Fonteneau\, 5\, boulevard de la Beaujoire\, Nantes\, FRA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇨🇮 Ivory Coast  (1-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5246832-6723@fotmob.com
+URL:https://www.fotmob.com/match/5246832
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5737559\nFriendlies
+DTEND:20260606T010000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260605T230000Z
+LOCATION:Q2 Stadium\, 10414 Mc Kalla Place\, Austin\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇵🇷 Puerto Rico - 🇸🇦 Saudi Arabia  (0-3) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5737559-7795@fotmob.com
+URL:https://www.fotmob.com/match/5737559
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5154126\nFriendlies
+DTEND:20260606T150000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260606T130000Z
+LOCATION:Stade Roi Baudouin\, Avenue de Marathon 135/2\, Laken\, Bruxelles (Brussel)\, BEL
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇹🇳 Tunisia  (5-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5154126-8263@fotmob.com
+URL:https://www.fotmob.com/match/5154126
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5418304\nFriendlies
+DTEND:20260606T194500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260606T174500Z
+LOCATION:Estádio Nacional\, Jamor\, Oeiras\, POR
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇨🇱 Chile  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5418304-8361@fotmob.com
+URL:https://www.fotmob.com/match/5418304
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5084645\nFriendlies
+DTEND:20260606T203000Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260606T183000Z
+LOCATION:Soldier Field\, 1410 South Museum Campus Drive\, Chicago\, Illinois\, USA
+SEQUENCE:0
+SUMMARY:🇺🇸 USA - 🇩🇪 Germany  (1-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5084645-8570@fotmob.com
+URL:https://www.fotmob.com/match/5084645
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5213042\nFriendlies
+DTEND:20260606T220000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260606T200000Z
+LOCATION:Raymond James Stadium\, 4201 North Dale Mabry Highway\, Tampa\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇳🇿 New Zealand  (1-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5213042-8491@fotmob.com
+URL:https://www.fotmob.com/match/5213042
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5667813\nFriendlies
+DTEND:20260607T000000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260606T220000Z
+LOCATION:Huntington Bank Field\, 100 Alfred Lerner Way\, Cleveland\, Ohio\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇪🇬 Egypt  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5667813-8256@fotmob.com
+URL:https://www.fotmob.com/match/5667813
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5656195\nFriendlies
+DTEND:20260607T020000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260607T000000Z
+LOCATION:Kyle Field\, Texas A&M University\, College Station\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇭🇳 Honduras  (2-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5656195-6706@fotmob.com
+URL:https://www.fotmob.com/match/5656195
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5159769\nFriendlies
+DTEND:20260607T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260607T184500Z
+LOCATION:Stadion Anđelko Herjavec\, Zagrebačka 94\, Varaždin\, CRO
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇸🇮 Slovenia  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5159769-10155@fotmob.com
+URL:https://www.fotmob.com/match/5159769
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5477270\nFriendlies
+DTEND:20260607T210000Z
+DTSTAMP:20261218T040638Z
+DTSTART:20260607T190000Z
+LOCATION:Pankritio Stadio\, Spyrou Moustakli\, Iraklio (Heraklion)\, GRE
+SEQUENCE:0
+SUMMARY:🇬🇷 Greece - 🇮🇹 Italy  (0-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5477270-8204@fotmob.com
+URL:https://www.fotmob.com/match/5477270
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5648191\nFriendlies
+DTEND:20260608T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260608T184500Z
+LOCATION:Icahn Stadium\, 10 Central Road\, New York City\, New York\, USA
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇺🇿 Uzbekistan  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5648191-6708@fotmob.com
+URL:https://www.fotmob.com/match/5648191
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5344896\nFriendlies
+DTEND:20260608T211000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260608T191000Z
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, 261\, Boulevard de Tournai\, l'Hôtel de Ville\, Villeneuve d'Ascq\, FRA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - Northern Ireland  (3-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5344896-6723@fotmob.com
+URL:https://www.fotmob.com/match/5344896
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5293453\nFriendlies
+DTEND:20260609T040000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260609T020000Z
+LOCATION:Estadio Cuauhtémoc\, Calle Calzada Ignacio Zaragoza\, Colonia Unidad Deportiva Puebla\, Puebla\, MEX
+SEQUENCE:0
+SUMMARY:🇵🇪 Peru - 🇪🇸 Spain  (1-3) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5293453-6720@fotmob.com
+URL:https://www.fotmob.com/match/5293453
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5737639\nFriendlies
+DTEND:20260610T010000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260609T230000Z
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇸🇳 Senegal  (0-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5737639-7795@fotmob.com
+URL:https://www.fotmob.com/match/5737639
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5418307\nFriendlies
+DTEND:20260610T030000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260610T010000Z
+LOCATION:Jordan-Hare Stadium\, 251 South Donahue Drive\, Auburn\, Alabama\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇮🇸 Iceland  (3-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5418307-6706@fotmob.com
+URL:https://www.fotmob.com/match/5418307
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5293170\nFriendlies
+DTEND:20260610T214500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260610T194500Z
+LOCATION:Estádio Dr. Magalhães Pessoa\, Avenida Bernardo Pimenta\, Leiria\, POR
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇳🇬 Nigeria  (2-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5293170-8361@fotmob.com
+URL:https://www.fotmob.com/match/5293170
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5213043\nFriendlies
+DTEND:20260610T230000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260610T210000Z
+LOCATION:Inter&Co Stadium\, 655 West Church Street\, Orlando\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇨🇷 Costa Rica  (3-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5213043-8491@fotmob.com
+URL:https://www.fotmob.com/match/5213043
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667764\nWorld Cup Grp. C
+DTEND:20260614T000000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260613T220000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇲🇦 Morocco  (1-1) | World Cup Grp. C
+TRANSP:TRANSPARENT
+UID:4667764-8256@fotmob.com
+URL:https://www.fotmob.com/match/4667764
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667777\nWorld Cup Grp. E
+DTEND:20260614T190000Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260614T170000Z
+LOCATION:Houston Stadium\, One Reliant Park Houston\, Houston\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇨🇼 Curacao  (7-1) | World Cup Grp. E
+TRANSP:TRANSPARENT
+UID:4667777-8570@fotmob.com
+URL:https://www.fotmob.com/match/4667777
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667783\nWorld Cup Grp. F
+DTEND:20260614T220000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260614T200000Z
+LOCATION:Dallas Stadium\, 1 AT&T Way\, Arlington\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇯🇵 Japan  (2-2) | World Cup Grp. F
+TRANSP:TRANSPARENT
+UID:4667783-6708@fotmob.com
+URL:https://www.fotmob.com/match/4667783
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667798\nWorld Cup Grp. H
+DTEND:20260615T180000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260615T160000Z
+LOCATION:Atlanta Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇨🇻 Cape Verde  (0-0) | World Cup Grp. H
+TRANSP:TRANSPARENT
+UID:4667798-6720@fotmob.com
+URL:https://www.fotmob.com/match/4667798
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667790\nWorld Cup Grp. G
+DTEND:20260615T210000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260615T190000Z
+LOCATION:Seattle Stadium\, 800 Occidental Avenue South\, Seattle\, Washington\, USA
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇪🇬 Egypt  (1-1) | World Cup Grp. G
+TRANSP:TRANSPARENT
+UID:4667790-8263@fotmob.com
+URL:https://www.fotmob.com/match/4667790
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667799\nWorld Cup Grp. H
+DTEND:20260616T000000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260615T220000Z
+LOCATION:Miami Stadium\, 2269 Dan Marino Boulevard\, Miami Gardens\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇺🇾 Uruguay  (1-1) | World Cup Grp. H
+TRANSP:TRANSPARENT
+UID:4667799-7795@fotmob.com
+URL:https://www.fotmob.com/match/4667799
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667804\nWorld Cup Grp. I
+DTEND:20260616T210000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260616T190000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇸🇳 Senegal  (3-1) | World Cup Grp. I
+TRANSP:TRANSPARENT
+UID:4667804-6723@fotmob.com
+URL:https://www.fotmob.com/match/4667804
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667812\nWorld Cup Grp. J
+DTEND:20260617T030000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260617T010000Z
+LOCATION:Kansas City Stadium\, 1 Arrowhead Drive\, Kansas City\, Missouri\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇩🇿 Algeria  (3-0) | World Cup Grp. J
+TRANSP:TRANSPARENT
+UID:4667812-6706@fotmob.com
+URL:https://www.fotmob.com/match/4667812
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667819\nWorld Cup Grp. K
+DTEND:20260617T190000Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260617T170000Z
+LOCATION:Houston Stadium\, One Reliant Park Houston\, Houston\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - DR Congo  (1-1) | World Cup Grp. K
+TRANSP:TRANSPARENT
+UID:4667819-8361@fotmob.com
+URL:https://www.fotmob.com/match/4667819
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667825\nWorld Cup Grp. L
+DTEND:20260617T220000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260617T200000Z
+LOCATION:Dallas Stadium\, 1 AT&T Way\, Arlington\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇭🇷 Croatia  (4-2) | World Cup Grp. L
+TRANSP:TRANSPARENT
+UID:4667825-8491@fotmob.com
+URL:https://www.fotmob.com/match/4667825
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667767\nWorld Cup Grp. C
+DTEND:20260620T023000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260620T003000Z
+LOCATION:Philadelphia Stadium\, 1020 Pattison Avenue\, Philadelphia\, Pennsylvania\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇭🇹 Haiti  (3-0) | World Cup Grp. C
+TRANSP:TRANSPARENT
+UID:4667767-8256@fotmob.com
+URL:https://www.fotmob.com/match/4667767
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667786\nWorld Cup Grp. F
+DTEND:20260620T190000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260620T170000Z
+LOCATION:Houston Stadium\, One Reliant Park Houston\, Houston\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇸🇪 Sweden  (5-1) | World Cup Grp. F
+TRANSP:TRANSPARENT
+UID:4667786-6708@fotmob.com
+URL:https://www.fotmob.com/match/4667786
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667780\nWorld Cup Grp. E
+DTEND:20260620T220000Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260620T200000Z
+LOCATION:Toronto Stadium\, 170 Princes’ Boulevard\, Toronto\, Ontario\, CAN
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇨🇮 Ivory Coast  (2-1) | World Cup Grp. E
+TRANSP:TRANSPARENT
+UID:4667780-8570@fotmob.com
+URL:https://www.fotmob.com/match/4667780
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667801\nWorld Cup Grp. H
+DTEND:20260621T180000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260621T160000Z
+LOCATION:Atlanta Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇸🇦 Saudi Arabia  (4-0) | World Cup Grp. H
+TRANSP:TRANSPARENT
+UID:4667801-7795@fotmob.com
+URL:https://www.fotmob.com/match/4667801
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667793\nWorld Cup Grp. G
+DTEND:20260621T210000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260621T190000Z
+LOCATION:Los Angeles Stadium\, 1000 South Prairie Avenue\, Inglewood\, California\, USA
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇮🇷 Iran  (0-0) | World Cup Grp. G
+TRANSP:TRANSPARENT
+UID:4667793-8263@fotmob.com
+URL:https://www.fotmob.com/match/4667793
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667815\nWorld Cup Grp. J
+DTEND:20260622T190000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260622T170000Z
+LOCATION:Dallas Stadium\, 1 AT&T Way\, Arlington\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇦🇹 Austria  (2-0) | World Cup Grp. J
+TRANSP:TRANSPARENT
+UID:4667815-6706@fotmob.com
+URL:https://www.fotmob.com/match/4667815
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667807\nWorld Cup Grp. I
+DTEND:20260622T230000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260622T210000Z
+LOCATION:Philadelphia Stadium\, 1020 Pattison Avenue\, Philadelphia\, Pennsylvania\, USA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇮🇶 Iraq  (3-0) | World Cup Grp. I
+TRANSP:TRANSPARENT
+UID:4667807-6723@fotmob.com
+URL:https://www.fotmob.com/match/4667807
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667822\nWorld Cup Grp. K
+DTEND:20260623T190000Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260623T170000Z
+LOCATION:Houston Stadium\, One Reliant Park Houston\, Houston\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇺🇿 Uzbekistan  (5-0) | World Cup Grp. K
+TRANSP:TRANSPARENT
+UID:4667822-8361@fotmob.com
+URL:https://www.fotmob.com/match/4667822
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667828\nWorld Cup Grp. L
+DTEND:20260623T220000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260623T200000Z
+LOCATION:Boston Stadium\, 1388 One Patriot Place\, Foxborough\, Massachusetts\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇬🇭 Ghana  (0-0) | World Cup Grp. L
+TRANSP:TRANSPARENT
+UID:4667828-8491@fotmob.com
+URL:https://www.fotmob.com/match/4667828
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667827\nWorld Cup Grp. L
+DTEND:20260624T010000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260623T230000Z
+LOCATION:Toronto Stadium\, 170 Princes’ Boulevard\, Toronto\, Ontario\, CAN
+SEQUENCE:0
+SUMMARY:🇵🇦 Panama - 🇭🇷 Croatia  (0-1) | World Cup Grp. L
+TRANSP:TRANSPARENT
+UID:4667827-10155@fotmob.com
+URL:https://www.fotmob.com/match/4667827
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667768\nWorld Cup Grp. C
+DTEND:20260625T000000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260624T220000Z
+LOCATION:Miami Stadium\, 2269 Dan Marino Boulevard\, Miami Gardens\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland - 🇧🇷 Brazil  (0-3) | World Cup Grp. C
+TRANSP:TRANSPARENT
+UID:4667768-8256@fotmob.com
+URL:https://www.fotmob.com/match/4667768
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667781\nWorld Cup Grp. E
+DTEND:20260625T220000Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260625T200000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇪🇨 Ecuador - 🇩🇪 Germany  (2-1) | World Cup Grp. E
+TRANSP:TRANSPARENT
+UID:4667781-8570@fotmob.com
+URL:https://www.fotmob.com/match/4667781
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667787\nWorld Cup Grp. F
+DTEND:20260626T010000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260625T230000Z
+LOCATION:Kansas City Stadium\, 1 Arrowhead Drive\, Kansas City\, Missouri\, USA
+SEQUENCE:0
+SUMMARY:🇹🇳 Tunisia - 🇳🇱 Netherlands  (1-3) | World Cup Grp. F
+TRANSP:TRANSPARENT
+UID:4667787-6708@fotmob.com
+URL:https://www.fotmob.com/match/4667787
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667808\nWorld Cup Grp. I
+DTEND:20260626T210000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260626T190000Z
+LOCATION:Boston Stadium\, 1388 One Patriot Place\, Foxborough\, Massachusetts\, USA
+SEQUENCE:0
+SUMMARY:🇳🇴 Norway - 🇫🇷 France  (1-4) | World Cup Grp. I
+TRANSP:TRANSPARENT
+UID:4667808-6723@fotmob.com
+URL:https://www.fotmob.com/match/4667808
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667802\nWorld Cup Grp. H
+DTEND:20260627T020000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260627T000000Z
+LOCATION:Guadalajara Stadium\, Avenida Circuito JVC Número 2800\, Centro JVC\, Zapopan\, MEX
+SEQUENCE:0
+SUMMARY:🇺🇾 Uruguay - 🇪🇸 Spain  (0-1) | World Cup Grp. H
+TRANSP:TRANSPARENT
+UID:4667802-6720@fotmob.com
+URL:https://www.fotmob.com/match/4667802
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667803\nWorld Cup Grp. H
+DTEND:20260627T020000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260627T000000Z
+LOCATION:Houston Stadium\, One Reliant Park Houston\, Houston\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇨🇻 Cape Verde - 🇸🇦 Saudi Arabia  (0-0) | World Cup Grp. H
+TRANSP:TRANSPARENT
+UID:4667803-7795@fotmob.com
+URL:https://www.fotmob.com/match/4667803
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667794\nWorld Cup Grp. G
+DTEND:20260627T050000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260627T030000Z
+LOCATION:BC Place Vancouver\, 777 Pacific Boulevard\, False Creek\, Vancouver\, British Columbia\, CAN
+SEQUENCE:0
+SUMMARY:🇳🇿 New Zealand - 🇧🇪 Belgium  (1-5) | World Cup Grp. G
+TRANSP:TRANSPARENT
+UID:4667794-8263@fotmob.com
+URL:https://www.fotmob.com/match/4667794
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667829\nWorld Cup Grp. L
+DTEND:20260627T230000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260627T210000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇵🇦 Panama - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (0-2) | World Cup Grp. L
+TRANSP:TRANSPARENT
+UID:4667829-8491@fotmob.com
+URL:https://www.fotmob.com/match/4667829
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667830\nWorld Cup Grp. L
+DTEND:20260627T230000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260627T210000Z
+LOCATION:Philadelphia Stadium\, 1020 Pattison Avenue\, Philadelphia\, Pennsylvania\, USA
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇬🇭 Ghana  (2-1) | World Cup Grp. L
+TRANSP:TRANSPARENT
+UID:4667830-10155@fotmob.com
+URL:https://www.fotmob.com/match/4667830
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667823\nWorld Cup Grp. K
+DTEND:20260628T013000Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260627T233000Z
+LOCATION:Miami Stadium\, 2269 Dan Marino Boulevard\, Miami Gardens\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇨🇴 Colombia - 🇵🇹 Portugal  (0-0) | World Cup Grp. K
+TRANSP:TRANSPARENT
+UID:4667823-8361@fotmob.com
+URL:https://www.fotmob.com/match/4667823
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4667816\nWorld Cup Grp. J
+DTEND:20260628T040000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260628T020000Z
+LOCATION:Dallas Stadium\, 1 AT&T Way\, Arlington\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇯🇴 Jordan - 🇦🇷 Argentina  (1-3) | World Cup Grp. J
+TRANSP:TRANSPARENT
+UID:4667816-6706@fotmob.com
+URL:https://www.fotmob.com/match/4667816
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653711\nWorld Cup
+DTEND:20260629T190000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260629T170000Z
+LOCATION:Houston Stadium\, One Reliant Park Houston\, Houston\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇯🇵 Japan  (2-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653711-8256@fotmob.com
+URL:https://www.fotmob.com/match/4653711
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653703\nWorld Cup
+DTEND:20260629T223000Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260629T203000Z
+LOCATION:Boston Stadium\, 1388 One Patriot Place\, Foxborough\, Massachusetts\, USA
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇵🇾 Paraguay  (4-5) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653703-8570@fotmob.com
+URL:https://www.fotmob.com/match/4653703
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653706\nWorld Cup
+DTEND:20260630T030000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260630T010000Z
+LOCATION:Monterrey Stadium\, Avenida Pablo Livas 2011\, Colonia La Pastora\, Guadalupe\, MEX
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇲🇦 Morocco  (3-4) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653706-6708@fotmob.com
+URL:https://www.fotmob.com/match/4653706
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653704\nWorld Cup
+DTEND:20260630T230000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260630T210000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇸🇪 Sweden  (3-0) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653704-6723@fotmob.com
+URL:https://www.fotmob.com/match/4653704
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653714\nWorld Cup
+DTEND:20260701T180000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260701T160000Z
+LOCATION:Atlanta Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - DR Congo  (2-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653714-8491@fotmob.com
+URL:https://www.fotmob.com/match/4653714
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653710\nWorld Cup
+DTEND:20260701T220000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260701T200000Z
+LOCATION:Seattle Stadium\, 800 Occidental Avenue South\, Seattle\, Washington\, USA
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇸🇳 Senegal  (3-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653710-8263@fotmob.com
+URL:https://www.fotmob.com/match/4653710
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653708\nWorld Cup
+DTEND:20260702T210000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260702T190000Z
+LOCATION:Los Angeles Stadium\, 1000 South Prairie Avenue\, Inglewood\, California\, USA
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇦🇹 Austria  (3-0) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653708-6720@fotmob.com
+URL:https://www.fotmob.com/match/4653708
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653707\nWorld Cup
+DTEND:20260703T010000Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260702T230000Z
+LOCATION:Toronto Stadium\, 170 Princes’ Boulevard\, Toronto\, Ontario\, CAN
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇭🇷 Croatia  (2-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653707-8361@fotmob.com
+URL:https://www.fotmob.com/match/4653707
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653715\nWorld Cup
+DTEND:20260704T000000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260703T220000Z
+LOCATION:Miami Stadium\, 2269 Dan Marino Boulevard\, Miami Gardens\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇨🇻 Cape Verde  (3-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653715-6706@fotmob.com
+URL:https://www.fotmob.com/match/4653715
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653842\nWorld Cup
+DTEND:20260704T230000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260704T210000Z
+LOCATION:Philadelphia Stadium\, 1020 Pattison Avenue\, Philadelphia\, Pennsylvania\, USA
+SEQUENCE:0
+SUMMARY:🇵🇾 Paraguay - 🇫🇷 France  (0-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653842-6723@fotmob.com
+URL:https://www.fotmob.com/match/4653842
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653846\nWorld Cup
+DTEND:20260705T220000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260705T200000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇧🇷 Brazil - 🇳🇴 Norway  (1-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653846-8256@fotmob.com
+URL:https://www.fotmob.com/match/4653846
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653847\nWorld Cup
+DTEND:20260706T030000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260706T010000Z
+LOCATION:Mexico City Stadium\, Calzada de Tlalpan 3665\, Coyoacán\, Ciudad de México\, MEX
+SEQUENCE:0
+SUMMARY:🇲🇽 Mexico - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (2-3) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653847-8491@fotmob.com
+URL:https://www.fotmob.com/match/4653847
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653844\nWorld Cup
+DTEND:20260706T210000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260706T190000Z
+LOCATION:Dallas Stadium\, 1 AT&T Way\, Arlington\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇪🇸 Spain  (0-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653844-6720@fotmob.com
+URL:https://www.fotmob.com/match/4653844
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653845\nWorld Cup
+DTEND:20260707T020000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20260707T000000Z
+LOCATION:Seattle Stadium\, 800 Occidental Avenue South\, Seattle\, Washington\, USA
+SEQUENCE:0
+SUMMARY:🇺🇸 USA - 🇧🇪 Belgium  (1-4) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653845-8263@fotmob.com
+URL:https://www.fotmob.com/match/4653845
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653848\nWorld Cup
+DTEND:20260707T180000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260707T160000Z
+LOCATION:Atlanta Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇪🇬 Egypt  (3-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653848-6706@fotmob.com
+URL:https://www.fotmob.com/match/4653848
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653851\nWorld Cup
+DTEND:20260709T220000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260709T200000Z
+LOCATION:Boston Stadium\, 1388 One Patriot Place\, Foxborough\, Massachusetts\, USA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇲🇦 Morocco  (2-0) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653851-6723@fotmob.com
+URL:https://www.fotmob.com/match/4653851
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653853\nWorld Cup
+DTEND:20260710T210000Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260710T190000Z
+LOCATION:Los Angeles Stadium\, 1000 South Prairie Avenue\, Inglewood\, California\, USA
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇧🇪 Belgium  (2-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653853-6720@fotmob.com
+URL:https://www.fotmob.com/match/4653853
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653852\nWorld Cup
+DTEND:20260711T230000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260711T210000Z
+LOCATION:Miami Stadium\, 2269 Dan Marino Boulevard\, Miami Gardens\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇳🇴 Norway - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (1-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653852-8491@fotmob.com
+URL:https://www.fotmob.com/match/4653852
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653854\nWorld Cup
+DTEND:20260712T030000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260712T010000Z
+LOCATION:Kansas City Stadium\, 1 Arrowhead Drive\, Kansas City\, Missouri\, USA
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇨🇭 Switzerland  (3-1) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653854-6706@fotmob.com
+URL:https://www.fotmob.com/match/4653854
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653855\nWorld Cup
+DTEND:20260714T210000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260714T190000Z
+LOCATION:Dallas Stadium\, 1 AT&T Way\, Arlington\, Texas\, USA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇪🇸 Spain  (0-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653855-6723@fotmob.com
+URL:https://www.fotmob.com/match/4653855
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653856\nWorld Cup
+DTEND:20260715T210000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260715T190000Z
+LOCATION:Atlanta Stadium\, 1 AMB Drive North West\, Atlanta\, Georgia\, USA
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇦🇷 Argentina  (1-2) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653856-6706@fotmob.com
+URL:https://www.fotmob.com/match/4653856
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/5769579\nClub Friendlies
 DTEND:20260718T153000Z
 DTSTAMP:20261217T074752Z
@@ -32,6 +1305,32 @@ SUMMARY:⚽️ Manchester United - Wrexham  (0-1) | ودية
 TRANSP:TRANSPARENT
 UID:5449681-10260@fotmob.com
 URL:https://www.fotmob.com/match/5449681
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653857\nWorld Cup
+DTEND:20260718T230000Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260718T210000Z
+LOCATION:Miami Stadium\, 2269 Dan Marino Boulevard\, Miami Gardens\, Florida\, USA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (4-6) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653857-6723@fotmob.com
+URL:https://www.fotmob.com/match/4653857
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/4653858\nWorld Cup
+DTEND:20260719T210000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20260719T190000Z
+LOCATION:New York New Jersey Stadium\, One MetLife Stadium Drive\, East Rutherford\, New Jersey\, USA
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇦🇷 Argentina  (1-0) | كأس العالم
+TRANSP:TRANSPARENT
+UID:4653858-6706@fotmob.com
+URL:https://www.fotmob.com/match/4653858
 END:VEVENT
 BEGIN:VEVENT
 CLASS:PUBLIC
@@ -450,7 +1749,7 @@ DTSTAMP:20261219T153008Z
 DTSTART:20260811T160000Z
 LOCATION:Mohammed Bin Zayed Stadium\, East Road\, Abū ẓabī (Abu Dhabi)\, UAE
 SEQUENCE:0
-SUMMARY:⚽️ Al-Jazira - Al Ittihad  (1-4) | AFC Champions League Elite Qualification
+SUMMARY:⚽️ Al-Jazira - Al Ittihad  (1-4) | تصفيات دوري أبطال آسيا
 TRANSP:TRANSPARENT
 UID:5980754-8577@fotmob.com
 URL:https://www.fotmob.com/match/5980754
@@ -1547,6 +2846,292 @@ URL:https://www.fotmob.com/match/5749680
 END:VEVENT
 BEGIN:VEVENT
 CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6052035\nGulf Cup Grp. A
+DTEND:20260923T200000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260923T180000Z
+LOCATION:Alinma Bank Stadium at King Abdullah Sport City\, Jeddah\, KSA
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇰🇼 Kuwait  (1-0) | Gulf Cup Grp. A
+TRANSP:TRANSPARENT
+UID:6052035-7795@fotmob.com
+URL:https://www.fotmob.com/match/6052035
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181825\nUEFA Nations League A Grp. 2
+DTEND:20260924T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260924T184500Z
+LOCATION:Johan Cruijff ArenA\, ArenA Boulevard 1\, Amsterdam\, NED
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇩🇪 Germany  (1-1) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181825-8570@fotmob.com
+URL:https://www.fotmob.com/match/5181825
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181862\nUEFA Nations League A Grp. 4
+DTEND:20260924T204500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260924T184500Z
+LOCATION:Estádio José Alvalade\, Rua Professor Fernando da Fonseca\, Lisboa\, POR
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales  (1-0) | UEFA Nations League A Grp. 4
+TRANSP:TRANSPARENT
+UID:5181862-8361@fotmob.com
+URL:https://www.fotmob.com/match/5181862
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5924776\nFriendlies
+DTEND:20260925T120000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260925T100000Z
+LOCATION:Queensland Country Bank Stadium\, 2 Pride Close\, Railway Estate\, Townsville\, AUS
+SEQUENCE:0
+SUMMARY:🇦🇺 Australia - 🇧🇷 Brazil  (1-1) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5924776-8256@fotmob.com
+URL:https://www.fotmob.com/match/5924776
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181788\nUEFA Nations League A Grp. 1
+DTEND:20260925T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20260925T184500Z
+LOCATION:Stadio Olimpico\, Viale dei Gladiatori\, 2 / Via del Foro Italico\, Roma\, ITA
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇧🇪 Belgium  (0-2) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181788-8204@fotmob.com
+URL:https://www.fotmob.com/match/5181788
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181789\nUEFA Nations League A Grp. 1
+DTEND:20260925T204500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260925T184500Z
+LOCATION:Turka Arac Muayene Kocaeli Stadyumu\, Turnaoğlu Caddesi\, Kocaeli\, TUR
+SEQUENCE:0
+SUMMARY:🇹🇷 Turkiye - 🇫🇷 France  (0-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181789-6723@fotmob.com
+URL:https://www.fotmob.com/match/5181789
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6052047\nGulf Cup Grp. A
+DTEND:20260926T200000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260926T180000Z
+LOCATION:Alinma Bank Stadium at King Abdullah Sport City\, Jeddah\, KSA
+SEQUENCE:0
+SUMMARY:🇴🇲 Oman - 🇸🇦 Saudi Arabia  (0-3) | Gulf Cup Grp. A
+TRANSP:TRANSPARENT
+UID:6052047-7795@fotmob.com
+URL:https://www.fotmob.com/match/6052047
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181849\nUEFA Nations League A Grp. 3
+DTEND:20260926T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260926T184500Z
+LOCATION:Fortuna Arena\, Vladivostocká 1460/10\, Vršovice\, Praha\, CZE
+SEQUENCE:0
+SUMMARY:🇨🇿 Czechia - 🇭🇷 Croatia  (1-2) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181849-10155@fotmob.com
+URL:https://www.fotmob.com/match/5181849
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181850\nUEFA Nations League A Grp. 3
+DTEND:20260926T204500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260926T184500Z
+LOCATION:Wembley Stadium\, Stadium Way\, Wembley\, Brent\, London\, ENG
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇪🇸 Spain  (2-3) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181850-8491@fotmob.com
+URL:https://www.fotmob.com/match/5181850
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181827\nUEFA Nations League A Grp. 2
+DTEND:20260927T180000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20260927T160000Z
+LOCATION:Stadion Rajko Mitić\, Ljutice Bogdana 1a\, Beograd\, SRB
+SEQUENCE:0
+SUMMARY:🇷🇸 Serbia - 🇳🇱 Netherlands  (1-2) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181827-6708@fotmob.com
+URL:https://www.fotmob.com/match/5181827
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181828\nUEFA Nations League A Grp. 2
+DTEND:20260927T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20260927T184500Z
+LOCATION:WWK Arena\, Bürgermeister Ulrich-Straße 90\, Augsburg\, GER
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇬🇷 Greece  (0-1) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181828-8570@fotmob.com
+URL:https://www.fotmob.com/match/5181828
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181864\nUEFA Nations League A Grp. 4
+DTEND:20260927T204500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20260927T184500Z
+LOCATION:Ullevaal Stadion\, Sognsveien 75\, Oslo\, NOR
+SEQUENCE:0
+SUMMARY:🇳🇴 Norway - 🇵🇹 Portugal  (1-2) | UEFA Nations League A Grp. 4
+TRANSP:TRANSPARENT
+UID:5181864-8361@fotmob.com
+URL:https://www.fotmob.com/match/5181864
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181790\nUEFA Nations League A Grp. 1
+DTEND:20260928T204500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20260928T184500Z
+LOCATION:Stade Roi Baudouin\, Avenue de Marathon 135/2\, Laken\, Bruxelles (Brussel)\, BEL
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇫🇷 France  (0-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181790-6723@fotmob.com
+URL:https://www.fotmob.com/match/5181790
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181791\nUEFA Nations League A Grp. 1
+DTEND:20260928T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20260928T184500Z
+LOCATION:Matlı Stadyumu Atatürk Spor Kompleksi\, Dikkaldırım Mah. Hayran Cad.\, Osmangazi\, Bursa\, TUR
+SEQUENCE:0
+SUMMARY:🇹🇷 Turkiye - 🇮🇹 Italy  (1-4) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181791-8204@fotmob.com
+URL:https://www.fotmob.com/match/5181791
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5924777\nFriendlies
+DTEND:20260929T120000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20260929T100000Z
+LOCATION:Suncorp Stadium\, 40 Castlemaine Street\, Milton\, Brisbane\, AUS
+SEQUENCE:0
+SUMMARY:🇦🇺 Australia - 🇧🇷 Brazil  (2-4) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5924777-8256@fotmob.com
+URL:https://www.fotmob.com/match/5924777
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6052048\nGulf Cup Grp. A
+DTEND:20260929T193000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20260929T173000Z
+LOCATION:Alinma Bank Stadium at King Abdullah Sport City\, Jeddah\, KSA
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇮🇶 Iraq  (2-0) | Gulf Cup Grp. A
+TRANSP:TRANSPARENT
+UID:6052048-7795@fotmob.com
+URL:https://www.fotmob.com/match/6052048
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181851\nUEFA Nations League A Grp. 3
+DTEND:20260929T204500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20260929T184500Z
+LOCATION:Fortuna Arena\, Vladivostocká 1460/10\, Vršovice\, Praha\, CZE
+SEQUENCE:0
+SUMMARY:🇨🇿 Czechia - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (0-2) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181851-8491@fotmob.com
+URL:https://www.fotmob.com/match/5181851
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181852\nUEFA Nations League A Grp. 3
+DTEND:20260929T204500Z
+DTSTAMP:20261217T155126Z
+DTSTART:20260929T184500Z
+LOCATION:Estadio Ramón Sánchez Pizjuán\, Avenida de Eduardo Dato\, Sevilla\, ESP
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇭🇷 Croatia  (4-1) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181852-6720@fotmob.com
+URL:https://www.fotmob.com/match/5181852
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6266052\nFriendlies
+DTEND:20261001T020000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20261001T000000Z
+LOCATION:Estadio Mario Alberto Kempes\, Avenida Cárcano\, Chateau Carreras\, Ciudad de Córdoba\, Provincia de \, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇧🇴 Bolivia  (4-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6266052-6706@fotmob.com
+URL:https://www.fotmob.com/match/6266052
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181829\nUEFA Nations League A Grp. 2
+DTEND:20261001T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20261001T184500Z
+LOCATION:Allianz Arena\, Werner-Heisenberg-Allee 25\, München\, GER
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇷🇸 Serbia  (2-0) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181829-8570@fotmob.com
+URL:https://www.fotmob.com/match/5181829
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181830\nUEFA Nations League A Grp. 2
+DTEND:20261001T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20261001T184500Z
+LOCATION:Stadio Toumbas\, Plateia Mikras Asias\, Thessaloníki\, GRE
+SEQUENCE:0
+SUMMARY:🇬🇷 Greece - 🇳🇱 Netherlands  (2-2) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181830-6708@fotmob.com
+URL:https://www.fotmob.com/match/5181830
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181865\nUEFA Nations League A Grp. 4
+DTEND:20261001T204500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20261001T184500Z
+LOCATION:Parken\, Per Henrik Lings Allé 2\, København\, DEN
+SEQUENCE:0
+SUMMARY:🇩🇰 Denmark - 🇵🇹 Portugal  (2-4) | UEFA Nations League A Grp. 4
+TRANSP:TRANSPARENT
+UID:5181865-8361@fotmob.com
+URL:https://www.fotmob.com/match/5181865
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/6369355\nClub Friendlies
 DTEND:20261002T123000Z
 DTSTAMP:20261217T074752Z
@@ -1557,6 +3142,214 @@ SUMMARY:⚽️ Juventus - Cremonese  (0-1) | ودية
 TRANSP:TRANSPARENT
 UID:6369355-9885@fotmob.com
 URL:https://www.fotmob.com/match/6369355
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181792\nUEFA Nations League A Grp. 1
+DTEND:20261002T204500Z
+DTSTAMP:20261219T084738Z
+DTSTART:20261002T184500Z
+LOCATION:Stade Maurice Dufrasne\, Rue de la Centrale 2\, Sclessin\, Liège (Luik)\, BEL
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇹🇷 Turkiye  (3-0) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181792-8263@fotmob.com
+URL:https://www.fotmob.com/match/5181792
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181793\nUEFA Nations League A Grp. 1
+DTEND:20261002T204500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20261002T184500Z
+LOCATION:Stade de France\, Rue Jules Rimet\, Saint-Denis\, FRA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇮🇹 Italy  (1-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181793-6723@fotmob.com
+URL:https://www.fotmob.com/match/5181793
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5985687\nFriendlies
+DTEND:20261003T160000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20261003T140000Z
+LOCATION:Vivekananda Yuba Bharati Krirangan Stadium\, Eastern Metropolitan Bypass\, Bidhannagar\, Kolkata\, IND
+SEQUENCE:0
+SUMMARY:🇮🇳 India - 🇧🇷 Brazil  (0-4) | ودية دولية
+TRANSP:TRANSPARENT
+UID:5985687-8256@fotmob.com
+URL:https://www.fotmob.com/match/5985687
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6052094\nGulf Cup
+DTEND:20261003T175500Z
+DTSTAMP:20261219T091924Z
+DTSTART:20261003T155500Z
+LOCATION:Alinma Bank Stadium at King Abdullah Sport City\, Jeddah\, KSA
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇶🇦 Qatar  (3-2) | كأس الخليج
+TRANSP:TRANSPARENT
+UID:6052094-7795@fotmob.com
+URL:https://www.fotmob.com/match/6052094
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181853\nUEFA Nations League A Grp. 3
+DTEND:20261003T180000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20261003T160000Z
+LOCATION:Stadion HNK Rijeka\, Rujevica ulica 6B\, Rijeka\, CRO
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (0-7) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181853-8491@fotmob.com
+URL:https://www.fotmob.com/match/5181853
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181854\nUEFA Nations League A Grp. 3
+DTEND:20261003T204500Z
+DTSTAMP:20261217T155126Z
+DTSTART:20261003T184500Z
+LOCATION:Estadio Municipal Carlos Tartiere\, C. Isidro Lángara\, Oviedo\, ESP
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇨🇿 Czechia  (3-1) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181854-6720@fotmob.com
+URL:https://www.fotmob.com/match/5181854
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6162939\nFriendlies
+DTEND:20261004T020000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20261004T000000Z
+LOCATION:Estadio Monumental\, Avenida Presidente José Figueroa Alcorta 7597\, Núñez\, Capital Federal\, Ciudad de Bueno\, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇧🇫 Burkina Faso  (7-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6162939-6706@fotmob.com
+URL:https://www.fotmob.com/match/6162939
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181831\nUEFA Nations League A Grp. 2
+DTEND:20261004T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20261004T184500Z
+LOCATION:Stadio Toumbas\, Plateia Mikras Asias\, Thessaloníki\, GRE
+SEQUENCE:0
+SUMMARY:🇬🇷 Greece - 🇩🇪 Germany  (0-0) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181831-8570@fotmob.com
+URL:https://www.fotmob.com/match/5181831
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181832\nUEFA Nations League A Grp. 2
+DTEND:20261004T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20261004T184500Z
+LOCATION:Philips Stadion\, Frederiklaan 10\, Eindhoven\, NED
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇷🇸 Serbia  (2-1) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181832-6708@fotmob.com
+URL:https://www.fotmob.com/match/5181832
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181867\nUEFA Nations League A Grp. 4
+DTEND:20261004T204500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20261004T184500Z
+LOCATION:Estádio Do Dragão\, Via Futebol Clube do Porto\, Porto\, POR
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇳🇴 Norway  (2-1) | UEFA Nations League A Grp. 4
+TRANSP:TRANSPARENT
+UID:5181867-8361@fotmob.com
+URL:https://www.fotmob.com/match/5181867
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181794\nUEFA Nations League A Grp. 1
+DTEND:20261005T204500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20261005T184500Z
+LOCATION:Stade de France\, Rue Jules Rimet\, Saint-Denis\, FRA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇧🇪 Belgium  (4-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181794-6723@fotmob.com
+URL:https://www.fotmob.com/match/5181794
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181795\nUEFA Nations League A Grp. 1
+DTEND:20261005T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20261005T184500Z
+LOCATION:Stadio Renato Dall'Ara\, Via Andrea Costa\, 174\, Bologna\, ITA
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇹🇷 Turkiye  (3-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181795-8204@fotmob.com
+URL:https://www.fotmob.com/match/5181795
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6052096\nGulf Cup
+DTEND:20261006T200000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20261006T180000Z
+LOCATION:Alinma Bank Stadium at King Abdullah Sport City\, Jeddah\, KSA
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - UAE  (2-0) | كأس الخليج
+TRANSP:TRANSPARENT
+UID:6052096-7795@fotmob.com
+URL:https://www.fotmob.com/match/6052096
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181855\nUEFA Nations League A Grp. 3
+DTEND:20261006T204500Z
+DTSTAMP:20261217T155126Z
+DTSTART:20261006T184500Z
+LOCATION:Stadion Poljud\, 8. Mediteranskih igara 2\, Split\, CRO
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇪🇸 Spain  (1-2) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181855-6720@fotmob.com
+URL:https://www.fotmob.com/match/5181855
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181856\nUEFA Nations League A Grp. 3
+DTEND:20261006T204500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20261006T184500Z
+LOCATION:Wembley Stadium\, Stadium Way\, Wembley\, Brent\, London\, ENG
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇨🇿 Czechia  (3-0) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181856-8491@fotmob.com
+URL:https://www.fotmob.com/match/5181856
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6266053\nFriendlies
+DTEND:20261007T010000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20261006T230000Z
+LOCATION:Estadio Monumental\, Avenida Presidente José Figueroa Alcorta 7597\, Núñez\, Capital Federal\, Ciudad de Bueno\, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇧🇯 Benin  (3-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6266053-6706@fotmob.com
+URL:https://www.fotmob.com/match/6266053
 END:VEVENT
 BEGIN:VEVENT
 CLASS:PUBLIC
@@ -2610,6 +4403,253 @@ SUMMARY:⚽️ Atlético Madrid - Barcelona  (1-2) | الدوري الإسبان
 TRANSP:TRANSPARENT
 UID:5868121-8634@fotmob.com
 URL:https://www.fotmob.com/match/5868121
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181796\nUEFA Nations League A Grp. 1
+DTEND:20261112T190000Z
+DTSTAMP:20261219T084738Z
+DTSTART:20261112T170000Z
+LOCATION:ISONEM Park Gürsel Aksel Stadyumu\, Mehmet Ali Akman\, 20/3. Sk. No:28\, Konak\, İzmir\, TUR
+SEQUENCE:0
+SUMMARY:🇹🇷 Turkiye - 🇧🇪 Belgium  (1-2) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181796-8263@fotmob.com
+URL:https://www.fotmob.com/match/5181796
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181797\nUEFA Nations League A Grp. 1
+DTEND:20261112T214500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20261112T194500Z
+LOCATION:Stadio Giuseppe Meazza\, Via Piccolomini 5\, Milano\, ITA
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇫🇷 France  (3-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181797-6723@fotmob.com
+URL:https://www.fotmob.com/match/5181797
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181857\nUEFA Nations League A Grp. 3
+DTEND:20261112T214500Z
+DTSTAMP:20261217T155126Z
+DTSTART:20261112T194500Z
+LOCATION:epet ARENA\, Milady Horákové 1066/98\, Letná\, Praha\, CZE
+SEQUENCE:0
+SUMMARY:🇨🇿 Czechia - 🇪🇸 Spain  (0-2) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181857-6720@fotmob.com
+URL:https://www.fotmob.com/match/5181857
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181858\nUEFA Nations League A Grp. 3
+DTEND:20261112T214500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20261112T194500Z
+LOCATION:Wembley Stadium\, Stadium Way\, Wembley\, Brent\, London\, ENG
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇭🇷 Croatia  (2-1) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181858-8491@fotmob.com
+URL:https://www.fotmob.com/match/5181858
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6539343\nFriendlies
+DTEND:20261113T163000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20261113T143000Z
+LOCATION:Jassim Bin Hamad Stadium (Al-Sadd Stadium)\, Al-Nadi Street / Ahmed Bin Taymiya Street\, Al-Soudan South\, ad-Dōha (Doha)\, QAT
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇰🇷 South Korea  (3-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6539343-7795@fotmob.com
+URL:https://www.fotmob.com/match/6539343
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181833\nUEFA Nations League A Grp. 2
+DTEND:20261113T214500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20261113T194500Z
+LOCATION:Johan Cruijff ArenA\, ArenA Boulevard 1\, Amsterdam\, NED
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇬🇷 Greece  (7-0) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181833-6708@fotmob.com
+URL:https://www.fotmob.com/match/5181833
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181834\nUEFA Nations League A Grp. 2
+DTEND:20261113T214500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20261113T194500Z
+LOCATION:Stadion Rajko Mitić\, Ljutice Bogdana 1a\, Beograd\, SRB
+SEQUENCE:0
+SUMMARY:🇷🇸 Serbia - 🇩🇪 Germany  (1-3) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181834-8570@fotmob.com
+URL:https://www.fotmob.com/match/5181834
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6462728\nFriendlies
+DTEND:20261114T010000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20261113T230000Z
+LOCATION:Estadio Alberto José Armando\, Brandsen 805\, La Boca\, Ciudad de Buenos Aires\, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇺🇾 Uruguay  (1-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6462728-6706@fotmob.com
+URL:https://www.fotmob.com/match/6462728
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6497224\nFriendlies
+DTEND:20261114T121500Z
+DTSTAMP:20261216T133210Z
+DTSTART:20261114T101500Z
+LOCATION:National Stadium\, 1 Stadium Drive\, Kallang\, Singapore\, SIN
+SEQUENCE:0
+SUMMARY:🇯🇵 Japan - 🇧🇷 Brazil  (3-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6497224-8256@fotmob.com
+URL:https://www.fotmob.com/match/6497224
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181870\nUEFA Nations League A Grp. 4
+DTEND:20261114T214500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20261114T194500Z
+LOCATION:Estádio Municipal de Braga\, Avenida do Estádio\, Braga\, POR
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇩🇰 Denmark  (1-4) | UEFA Nations League A Grp. 4
+TRANSP:TRANSPARENT
+UID:5181870-8361@fotmob.com
+URL:https://www.fotmob.com/match/5181870
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181798\nUEFA Nations League A Grp. 1
+DTEND:20261115T214500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20261115T194500Z
+LOCATION:Stade Roi Baudouin\, Avenue de Marathon 135/2\, Laken\, Bruxelles (Brussel)\, BEL
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇮🇹 Italy  (4-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181798-8204@fotmob.com
+URL:https://www.fotmob.com/match/5181798
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181799\nUEFA Nations League A Grp. 1
+DTEND:20261115T214500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20261115T194500Z
+LOCATION:Stade Atlantique Bordeaux Métropole\, Avenue de la Jallere\, Bordeaux\, FRA
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇹🇷 Turkiye  (2-1) | UEFA Nations League A Grp. 1
+TRANSP:TRANSPARENT
+UID:5181799-6723@fotmob.com
+URL:https://www.fotmob.com/match/5181799
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181859\nUEFA Nations League A Grp. 3
+DTEND:20261115T214500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20261115T194500Z
+LOCATION:Opus Arena\, Osijek\, CRO
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇨🇿 Czechia  (2-1) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181859-10155@fotmob.com
+URL:https://www.fotmob.com/match/5181859
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181860\nUEFA Nations League A Grp. 3
+DTEND:20261115T214500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20261115T194500Z
+LOCATION:Riyadh Air Metropolitano\, Avenida de Luis Aragonés\, 4\, San Blas-Canillejas\, Madrid\, ESP
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England  (2-3) | UEFA Nations League A Grp. 3
+TRANSP:TRANSPARENT
+UID:5181860-8491@fotmob.com
+URL:https://www.fotmob.com/match/5181860
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181835\nUEFA Nations League A Grp. 2
+DTEND:20261116T214500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20261116T194500Z
+LOCATION:Olympiastadion Berlin\, Olympischer Platz 3\, Berlin\, GER
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇳🇱 Netherlands  (5-0) | UEFA Nations League A Grp. 2
+TRANSP:TRANSPARENT
+UID:5181835-8570@fotmob.com
+URL:https://www.fotmob.com/match/5181835
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6487085\nFriendlies
+DTEND:20261117T120000Z
+DTSTAMP:20261216T133210Z
+DTSTART:20261117T100000Z
+LOCATION:National Stadium\, 1 Stadium Drive\, Kallang\, Singapore\, SIN
+SEQUENCE:0
+SUMMARY:🇸🇬 Singapore - 🇧🇷 Brazil  (0-7) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6487085-8256@fotmob.com
+URL:https://www.fotmob.com/match/6487085
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6539358\nFriendlies
+DTEND:20261117T173000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20261117T153000Z
+LOCATION:Jassim Bin Hamad Stadium (Al-Sadd Stadium)\, Al-Nadi Street / Ahmed Bin Taymiya Street\, Al-Soudan South\, ad-Dōha (Doha)\, QAT
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇺🇿 Uzbekistan  (1-2) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6539358-7795@fotmob.com
+URL:https://www.fotmob.com/match/6539358
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5181872\nUEFA Nations League A Grp. 4
+DTEND:20261117T214500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20261117T194500Z
+LOCATION:Cardiff City Stadium\, Leckwith Road\, Cardiff (Caerdydd)\, WAL
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales - 🇵🇹 Portugal  (2-3) | UEFA Nations League A Grp. 4
+TRANSP:TRANSPARENT
+UID:5181872-8361@fotmob.com
+URL:https://www.fotmob.com/match/5181872
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6462729\nFriendlies
+DTEND:20261118T010000Z
+DTSTAMP:20261218T162029Z
+DTSTART:20261117T230000Z
+LOCATION:Estadio Mario Alberto Kempes\, Avenida Cárcano\, Chateau Carreras\, Ciudad de Córdoba\, Provincia de \, ARG
+SEQUENCE:0
+SUMMARY:🇦🇷 Argentina - 🇨🇷 Costa Rica  (7-0) | ودية دولية
+TRANSP:TRANSPARENT
+UID:6462729-6706@fotmob.com
+URL:https://www.fotmob.com/match/6462729
 END:VEVENT
 BEGIN:VEVENT
 CLASS:PUBLIC
@@ -5703,6 +7743,157 @@ URL:https://www.fotmob.com/match/5749924
 END:VEVENT
 BEGIN:VEVENT
 CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694091\nUEFA Nations League A Championship Playoff
+DTEND:20270325T214500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20270325T194500Z
+SEQUENCE:0
+SUMMARY:🇪🇸 Spain - 🇫🇷 France | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694091-6723@fotmob.com
+URL:https://www.fotmob.com/match/6694091
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694094\nUEFA Nations League A Championship Playoff
+DTEND:20270325T214500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20270325T194500Z
+LOCATION:Koning Boudewijnstadion
+SEQUENCE:0
+SUMMARY:🇧🇪 Belgium - 🇩🇪 Germany | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694094-8570@fotmob.com
+URL:https://www.fotmob.com/match/6694094
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858149\nEURO Qualification Grp. K
+DTEND:20270326T214500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20270326T194500Z
+LOCATION:Estadi Nacional d'Andorra
+SEQUENCE:0
+SUMMARY:🇦🇩 Andorra - 🇮🇹 Italy | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858149-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858149
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694092\nUEFA Nations League A Championship Playoff
+DTEND:20270327T190000Z
+DTSTAMP:20261218T105635Z
+DTSTART:20270327T170000Z
+LOCATION:Ullevaal
+SEQUENCE:0
+SUMMARY:🇳🇴 Norway - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694092-8491@fotmob.com
+URL:https://www.fotmob.com/match/6694092
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694093\nUEFA Nations League A Championship Playoff
+DTEND:20270327T214500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20270327T194500Z
+SEQUENCE:0
+SUMMARY:🇳🇱 Netherlands - 🇵🇹 Portugal | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694093-8361@fotmob.com
+URL:https://www.fotmob.com/match/6694093
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6696063\nUEFA Nations League A Qualification
+DTEND:20270327T214500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20270327T194500Z
+LOCATION:Aviva Stadium
+SEQUENCE:0
+SUMMARY:🇮🇪 Ireland - 🇭🇷 Croatia | UEFA Nations League A Qualification
+TRANSP:TRANSPARENT
+UID:6696063-10155@fotmob.com
+URL:https://www.fotmob.com/match/6696063
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694095\nUEFA Nations League A Championship Playoff
+DTEND:20270328T204500Z
+DTSTAMP:20261217T173144Z
+DTSTART:20270328T184500Z
+LOCATION:Stade de France
+SEQUENCE:0
+SUMMARY:🇫🇷 France - 🇪🇸 Spain | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694095-6723@fotmob.com
+URL:https://www.fotmob.com/match/6694095
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694098\nUEFA Nations League A Championship Playoff
+DTEND:20270328T204500Z
+DTSTAMP:20261218T113343Z
+DTSTART:20270328T184500Z
+SEQUENCE:0
+SUMMARY:🇩🇪 Germany - 🇧🇪 Belgium | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694098-8570@fotmob.com
+URL:https://www.fotmob.com/match/6694098
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858151\nEURO Qualification Grp. K
+DTEND:20270329T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20270329T184500Z
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇫🇮 Finland | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858151-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858151
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694096\nUEFA Nations League A Championship Playoff
+DTEND:20270330T204500Z
+DTSTAMP:20261218T105635Z
+DTSTART:20270330T184500Z
+LOCATION:Wembley
+SEQUENCE:0
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 England - 🇳🇴 Norway | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694096-8491@fotmob.com
+URL:https://www.fotmob.com/match/6694096
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6694097\nUEFA Nations League A Championship Playoff
+DTEND:20270330T204500Z
+DTSTAMP:20261216T135052Z
+DTSTART:20270330T184500Z
+SEQUENCE:0
+SUMMARY:🇵🇹 Portugal - 🇳🇱 Netherlands | UEFA Nations League A Championship Playoff
+TRANSP:TRANSPARENT
+UID:6694097-8361@fotmob.com
+URL:https://www.fotmob.com/match/6694097
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6696065\nUEFA Nations League A Qualification
+DTEND:20270330T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20270330T184500Z
+LOCATION:Stadion Maksimir
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇮🇪 Ireland | UEFA Nations League A Qualification
+TRANSP:TRANSPARENT
+UID:6696065-10155@fotmob.com
+URL:https://www.fotmob.com/match/6696065
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/1000021573\nSaudi Pro League
 DTEND:20270402T020000Z
 DTSTAMP:20261219T153008Z
@@ -6833,5 +9024,220 @@ SUMMARY:⚽️ Sassuolo - Inter | الدوري الإيطالي
 TRANSP:TRANSPARENT
 UID:5750019-8636@fotmob.com
 URL:https://www.fotmob.com/match/5750019
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858152\nEURO Qualification Grp. K
+DTEND:20270611T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20270611T184500Z
+LOCATION:Grbavica Stadium
+SEQUENCE:0
+SUMMARY:🇧🇦 Bosnia and Herzegovina - 🇮🇹 Italy | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858152-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858152
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858247\nEURO Qualification Grp. L
+DTEND:20270612T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20270612T184500Z
+SEQUENCE:0
+SUMMARY:Kosovo - 🇭🇷 Croatia | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858247-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858247
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858155\nEURO Qualification Grp. K
+DTEND:20270614T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20270614T184500Z
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇦🇱 Albania | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858155-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858155
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858248\nEURO Qualification Grp. L
+DTEND:20270615T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20270615T184500Z
+LOCATION:Stadion Maksimir
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇬🇮 Gibraltar | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858248-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858248
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858157\nEURO Qualification Grp. K
+DTEND:20270923T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20270923T184500Z
+LOCATION:Olympiastadion
+SEQUENCE:0
+SUMMARY:🇫🇮 Finland - 🇮🇹 Italy | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858157-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858157
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858251\nEURO Qualification Grp. L
+DTEND:20270924T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20270924T184500Z
+LOCATION:Zimbru Stadium
+SEQUENCE:0
+SUMMARY:🇲🇩 Moldova - 🇭🇷 Croatia | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858251-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858251
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858252\nEURO Qualification Grp. L
+DTEND:20270927T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20270927T184500Z
+LOCATION:Stadion Maksimir
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇦🇹 Austria | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858252-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858252
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858161\nEURO Qualification Grp. K
+DTEND:20270930T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20270930T184500Z
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇧🇦 Bosnia and Herzegovina | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858161-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858161
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858254\nEURO Qualification Grp. L
+DTEND:20271001T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20271001T184500Z
+LOCATION:Stadion Maksimir
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - Kosovo | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858254-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858254
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858162\nEURO Qualification Grp. K
+DTEND:20271003T204500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20271003T184500Z
+LOCATION:Air Albania Stadium
+SEQUENCE:0
+SUMMARY:🇦🇱 Albania - 🇮🇹 Italy | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858162-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858162
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858256\nEURO Qualification Grp. L
+DTEND:20271004T204500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20271004T184500Z
+SEQUENCE:0
+SUMMARY:🇦🇹 Austria - 🇭🇷 Croatia | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858256-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858256
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858258\nEURO Qualification Grp. L
+DTEND:20271111T214500Z
+DTSTAMP:20261219T154203Z
+DTSTART:20271111T194500Z
+SEQUENCE:0
+SUMMARY:🇬🇮 Gibraltar - 🇭🇷 Croatia | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858258-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858258
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858165\nEURO Qualification Grp. K
+DTEND:20271113T214500Z
+DTSTAMP:20261218T040638Z
+DTSTART:20271113T194500Z
+SEQUENCE:0
+SUMMARY:🇮🇹 Italy - 🇦🇩 Andorra | EURO Qualification Grp. K
+TRANSP:TRANSPARENT
+UID:6858165-8204@fotmob.com
+URL:https://www.fotmob.com/match/6858165
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6858261\nEURO Qualification Grp. L
+DTEND:20271114T160000Z
+DTSTAMP:20261219T154203Z
+DTSTART:20271114T140000Z
+LOCATION:Stadion Maksimir
+SEQUENCE:0
+SUMMARY:🇭🇷 Croatia - 🇲🇩 Moldova | EURO Qualification Grp. L
+TRANSP:TRANSPARENT
+UID:6858261-10155@fotmob.com
+URL:https://www.fotmob.com/match/6858261
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5498688\nAsian Cup Grp. A
+DTEND:20271223T190000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20271223T170000Z
+LOCATION:King Fahd International Stadium
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - Palestine | Asian Cup Grp. A
+TRANSP:TRANSPARENT
+UID:5498688-7795@fotmob.com
+URL:https://www.fotmob.com/match/5498688
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5498689\nAsian Cup Grp. A
+DTEND:20271228T190000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20271228T170000Z
+LOCATION:King Fahd International Stadium
+SEQUENCE:0
+SUMMARY:🇴🇲 Oman - 🇸🇦 Saudi Arabia | Asian Cup Grp. A
+TRANSP:TRANSPARENT
+UID:5498689-7795@fotmob.com
+URL:https://www.fotmob.com/match/5498689
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5498692\nAsian Cup Grp. A
+DTEND:20280102T190000Z
+DTSTAMP:20261219T091924Z
+DTSTART:20280102T170000Z
+LOCATION:King Abdullah Sports City
+SEQUENCE:0
+SUMMARY:🇸🇦 Saudi Arabia - 🇰🇼 Kuwait | Asian Cup Grp. A
+TRANSP:TRANSPARENT
+UID:5498692-7795@fotmob.com
+URL:https://www.fotmob.com/match/5498692
 END:VEVENT
 END:VCALENDAR
