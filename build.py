@@ -129,12 +129,25 @@ def kooora(day):
     _ko_cache[day] = rows
     return rows
 
+ARAB = re.compile(r"mena|thmanyah|ثمانية|ssc|starz|شاهد|shahid|stc|\btod\b|mbc|abu dhabi|ad sport|^bein sports \d", re.I)
+def arab_channels(ch):
+    keep = []
+    for c in ch.split(" / "):
+        c = c.strip()
+        if not ARAB.search(c) or "connect" in c.lower():
+            continue
+        c = re.sub(r"(?i)bein sports mena (\d+)", r"beIN SPORTS \1", c).replace("Thmanyah", "ثمانية")
+        c = re.sub(r"(?i)^starz ?play( app)?$", "STARZPLAY", c)
+        if c not in keep:
+            keep.append(c)
+    return " / ".join(keep[:3])
+
 def find_channel(team, start_utc):
     days = {(start_utc + datetime.timedelta(hours=3)).date(), start_utc.date()}
     for day in days:
         for a, b, st, ch in kooora(day):
             if abs((st - start_utc).total_seconds()) <= 900 and (team_match(a, team) or team_match(b, team)):
-                return ch.replace("Thmanyah", "ثمانية")
+                return arab_channels(ch)
     for off in (2, 3):  # Cairo winter / summer time
         local = start_utc + datetime.timedelta(hours=off)
         for a, b, tm, ch in yallakora(local.date()):
@@ -142,7 +155,7 @@ def find_channel(team, start_utc):
                 continue
             h, m = map(int, tm.split(":"))
             if abs((local.hour * 60 + local.minute) - (h * 60 + m)) <= 20:
-                return ch
+                return arab_channels(ch) or ch
     return ""
 
 URL = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
@@ -171,9 +184,10 @@ CH = {}  # exact channels found earlier, recovered from the previous matches.ics
 if os.path.exists("matches.ics"):
     for old in re.findall(r"BEGIN:VEVENT.*?END:VEVENT", open("matches.ics", encoding="utf-8").read(), re.S):
         mid = re.search(r"/match/(\d+)", old)
-        tv = re.search(r"📺 ([^|\r\n]*\d)\s*$", field(unfold(old), "SUMMARY"))
+        tv = re.search(r"📺 ([^|\r\n]*\d)\s*$", field(unfold(old), "LOCATION")) or \
+             re.search(r"📺 ([^|\r\n]*\d)\s*$", field(unfold(old), "SUMMARY"))
         if mid and tv:
-            CH[mid.group(1)] = tv.group(1).strip()
+            CH[mid.group(1)] = arab_channels(tv.group(1).strip()) or tv.group(1).strip()
 now_utc = datetime.datetime.utcnow()
 for team, tid in TEAMS.items():
     try:
@@ -213,8 +227,12 @@ for team, tid in TEAMS.items():
                 base = max((k for k in COMP_AR if comp.startswith(k)), key=len, default=None)
                 ar = COMP_AR[base] if base else comp
             ev = re.sub(r"^(SUMMARY:.*)$", lambda mm: mm.group(1) + " | " + ar, ev, count=1, flags=re.M)
-        if tv:
-            ev = re.sub(r"^(SUMMARY:.*)$", lambda mm: mm.group(1) + " | 📺 " + tv, ev, count=1, flags=re.M)
+        if tv:  # channel goes in the small line under the title (location), not the title
+            loc = "📺 " + tv.replace(",", "\\,").replace(";", "\\;")
+            if re.search(r"^LOCATION[^:]*:", ev, re.M):
+                ev = re.sub(r"^LOCATION[^:]*:.*$", lambda mm: "LOCATION:" + loc, ev, count=1, flags=re.M)
+            else:
+                ev = ev.replace("\nEND:VEVENT", "\nLOCATION:" + loc + "\nEND:VEVENT")
         events.append((start, ev))
         added += 1
     report.append(f"{team}: {len(evs)} matches ({added} new)\n  " + "\n  ".join(f"{c or '?'}: {n}" for c, n in sorted(comps.items(), key=lambda x: -x[1])))
