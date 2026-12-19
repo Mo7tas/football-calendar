@@ -8,6 +8,23 @@ TEAMS = {
     "برشلونة": 8634,
     "يوفنتوس": 9885, "إنتر": 8636, "ميلان": 8564,
 }
+COMP_AR = {
+    "Saudi Pro League": "الدوري السعودي", "King's Cup": "كأس الملك",
+    "Saudi Super Cup": "السوبر السعودي",
+    "AFC Champions League Elite": "دوري أبطال آسيا للنخبة",
+    "AFC Champions League Elite West": "دوري أبطال آسيا للنخبة",
+    "AFC Champions League": "دوري أبطال آسيا",
+    "Premier League": "الدوري الإنجليزي", "FA Cup": "كأس الاتحاد الإنجليزي",
+    "EFL Cup": "كأس الرابطة الإنجليزية", "League Cup": "كأس الرابطة الإنجليزية",
+    "Carabao Cup": "كأس الرابطة الإنجليزية", "Community Shield": "الدرع الخيرية",
+    "LaLiga": "الدوري الإسباني", "Copa del Rey": "كأس ملك إسبانيا",
+    "Super Cup": "السوبر", "Supercopa de España": "السوبر الإسباني",
+    "Serie A": "الدوري الإيطالي", "Coppa Italia": "كأس إيطاليا",
+    "Super Cup Italy": "السوبر الإيطالي", "Supercoppa Italiana": "السوبر الإيطالي",
+    "Champions League": "دوري أبطال أوروبا", "Europa League": "الدوري الأوروبي",
+    "Conference League": "دوري المؤتمر", "UEFA Super Cup": "السوبر الأوروبي",
+    "FIFA Club World Cup": "كأس العالم للأندية", "Club Friendlies": "ودية",
+}
 URL = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
 
 def fetch(url):
@@ -33,19 +50,25 @@ for team, tid in TEAMS.items():
     if not evs:
         print(f"EMPTY {team}")
         sys.exit(1)
-    added = 0
+    added, comps = 0, {}
     for ev in evs:
         start = field(ev, "DTSTART")
-        summ = field(ev, "SUMMARY")
-        key = field(ev, "UID") or (start + summ)
-        alt = start + "|" + "".join(sorted(re.sub(r"[^a-z]", " ", summ.lower()).split()))
-        if key in seen or alt in seen:
+        url = field(ev, "URL") or field(ev, "DESCRIPTION")
+        m = re.search(r"/match/(\d+)", url)
+        key = m.group(1) if m else start + field(ev, "SUMMARY")
+        desc = field(ev, "DESCRIPTION")
+        comp = desc.split("\\n")[-1].strip() if "\\n" in desc else ""
+        comps[comp] = comps.get(comp, 0) + 1
+        if key in seen:
             continue
-        seen.update({key, alt})
+        seen.add(key)
+        ev = re.sub(r"BEGIN:VALARM.*?END:VALARM\n?", "", ev, flags=re.S)  # no 15-min alerts
+        if comp:
+            ar = COMP_AR.get(comp, comp)
+            ev = re.sub(r"^(SUMMARY:.*)$", lambda mm: mm.group(1) + " | " + ar, ev, count=1, flags=re.M)
         events.append((start, ev))
         added += 1
-    comps = sorted({field(e, "DESCRIPTION")[:70] or field(e, "LOCATION")[:70] for e in evs})
-    report.append(f"{team}: {len(evs)} matches ({added} new)\n  " + "\n  ".join(comps[:25]))
+    report.append(f"{team}: {len(evs)} matches ({added} new)\n  " + "\n  ".join(f"{c or '?'}: {n}" for c, n in sorted(comps.items(), key=lambda x: -x[1])))
 
 events.sort()
 now = datetime.datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
