@@ -1,302 +1,80 @@
-updated 20261219T153008Z
+updated 20261219T153129Z
 total 527
 
 الاتحاد: 46 matches (46 new)
-  https://www.fotmob.com/match/1000021473\nSaudi Pro League
-  https://www.fotmob.com/match/1000021480\nSaudi Pro League
-  https://www.fotmob.com/match/1000021488\nSaudi Pro League
-  https://www.fotmob.com/match/1000021501\nSaudi Pro League
-  https://www.fotmob.com/match/1000021506\nSaudi Pro League
-  https://www.fotmob.com/match/1000021518\nSaudi Pro League
-  https://www.fotmob.com/match/1000021525\nSaudi Pro League
-  https://www.fotmob.com/match/1000021534\nSaudi Pro League
-  https://www.fotmob.com/match/1000021543\nSaudi Pro League
-  https://www.fotmob.com/match/1000021555\nSaudi Pro League
-  https://www.fotmob.com/match/1000021560\nSaudi Pro League
-  https://www.fotmob.com/match/1000021573\nSaudi Pro League
-  https://www.fotmob.com/match/1000021577\nSaudi Pro League
-  https://www.fotmob.com/match/1000021592\nSaudi Pro League
-  https://www.fotmob.com/match/1000021596\nSaudi Pro League
-  https://www.fotmob.com/match/1000021611\nSaudi Pro League
-  https://www.fotmob.com/match/1000021616\nSaudi Pro League
-  https://www.fotmob.com/match/1000021629\nSaudi Pro League
-  https://www.fotmob.com/match/1000021634\nSaudi Pro League
-  https://www.fotmob.com/match/1000021639\nSaudi Pro League
-  https://www.fotmob.com/match/1000021650\nSaudi Pro League
-  https://www.fotmob.com/match/1000021665\nSaudi Pro League
-  https://www.fotmob.com/match/5853726\nKing's Cup
-  https://www.fotmob.com/match/5969053\nSaudi Pro League
-  https://www.fotmob.com/match/5970094\nSaudi Pro League
+  Saudi Pro League: 34
+  AFC Champions League Elite West: 8
+  King's Cup: 2
+  Club Friendlies: 1
+  AFC Champions League Elite Qualification: 1
 
 مان سيتي: 56 matches (56 new)
-  https://www.fotmob.com/match/5406269\nClub Friendlies
-  https://www.fotmob.com/match/5793186\nCommunity Shield
-  https://www.fotmob.com/match/5795370\nPremier League
-  https://www.fotmob.com/match/5795429\nPremier League
-  https://www.fotmob.com/match/5795442\nPremier League
-  https://www.fotmob.com/match/5795452\nPremier League
-  https://www.fotmob.com/match/5795461\nPremier League
-  https://www.fotmob.com/match/5795472\nPremier League
-  https://www.fotmob.com/match/5795481\nPremier League
-  https://www.fotmob.com/match/5795486\nPremier League
-  https://www.fotmob.com/match/5795502\nPremier League
-  https://www.fotmob.com/match/5795513\nPremier League
-  https://www.fotmob.com/match/5795522\nPremier League
-  https://www.fotmob.com/match/5795525\nPremier League
-  https://www.fotmob.com/match/5795542\nPremier League
-  https://www.fotmob.com/match/5795547\nPremier League
-  https://www.fotmob.com/match/5795563\nPremier League
-  https://www.fotmob.com/match/5795572\nPremier League
-  https://www.fotmob.com/match/5795583\nPremier League
-  https://www.fotmob.com/match/5795588\nPremier League
-  https://www.fotmob.com/match/5795602\nPremier League
-  https://www.fotmob.com/match/5795611\nPremier League
-  https://www.fotmob.com/match/5795622\nPremier League
-  https://www.fotmob.com/match/5795626\nPremier League
-  https://www.fotmob.com/match/5795642\nPremier League
+  Premier League: 38
+  Champions League: 8
+  EFL Cup: 5
+  Club Friendlies: 3
+  Community Shield: 1
+  FA Cup: 1
 
 آرسنال: 54 matches (51 new)
-  https://www.fotmob.com/match/5274629\nClub Friendlies
-  https://www.fotmob.com/match/5793186\nCommunity Shield
-  https://www.fotmob.com/match/5795363\nPremier League
-  https://www.fotmob.com/match/5795426\nPremier League
-  https://www.fotmob.com/match/5795435\nPremier League
-  https://www.fotmob.com/match/5795453\nPremier League
-  https://www.fotmob.com/match/5795457\nPremier League
-  https://www.fotmob.com/match/5795465\nPremier League
-  https://www.fotmob.com/match/5795483\nPremier League
-  https://www.fotmob.com/match/5795485\nPremier League
-  https://www.fotmob.com/match/5795501\nPremier League
-  https://www.fotmob.com/match/5795505\nPremier League
-  https://www.fotmob.com/match/5795523\nPremier League
-  https://www.fotmob.com/match/5795525\nPremier League
-  https://www.fotmob.com/match/5795537\nPremier League
-  https://www.fotmob.com/match/5795554\nPremier League
-  https://www.fotmob.com/match/5795555\nPremier League
-  https://www.fotmob.com/match/5795566\nPremier League
-  https://www.fotmob.com/match/5795577\nPremier League
-  https://www.fotmob.com/match/5795589\nPremier League
-  https://www.fotmob.com/match/5795596\nPremier League
-  https://www.fotmob.com/match/5795605\nPremier League
-  https://www.fotmob.com/match/5795620\nPremier League
-  https://www.fotmob.com/match/5795625\nPremier League
-  https://www.fotmob.com/match/5795642\nPremier League
+  Premier League: 38
+  Champions League: 8
+  Club Friendlies: 4
+  EFL Cup: 2
+  Community Shield: 1
+  FA Cup: 1
 
 ليفربول: 58 matches (54 new)
-  https://www.fotmob.com/match/5498878\nClub Friendlies
-  https://www.fotmob.com/match/5498879\nClub Friendlies
-  https://www.fotmob.com/match/5498880\nClub Friendlies
-  https://www.fotmob.com/match/5765326\nClub Friendlies
-  https://www.fotmob.com/match/5765327\nClub Friendlies
-  https://www.fotmob.com/match/5795371\nPremier League
-  https://www.fotmob.com/match/5795431\nPremier League
-  https://www.fotmob.com/match/5795441\nPremier League
-  https://www.fotmob.com/match/5795451\nPremier League
-  https://www.fotmob.com/match/5795455\nPremier League
-  https://www.fotmob.com/match/5795472\nPremier League
-  https://www.fotmob.com/match/5795476\nPremier League
-  https://www.fotmob.com/match/5795492\nPremier League
-  https://www.fotmob.com/match/5795501\nPremier League
-  https://www.fotmob.com/match/5795507\nPremier League
-  https://www.fotmob.com/match/5795521\nPremier League
-  https://www.fotmob.com/match/5795528\nPremier League
-  https://www.fotmob.com/match/5795541\nPremier League
-  https://www.fotmob.com/match/5795548\nPremier League
-  https://www.fotmob.com/match/5795562\nPremier League
-  https://www.fotmob.com/match/5795571\nPremier League
-  https://www.fotmob.com/match/5795580\nPremier League
-  https://www.fotmob.com/match/5795585\nPremier League
-  https://www.fotmob.com/match/5795601\nPremier League
-  https://www.fotmob.com/match/5795614\nPremier League
+  Premier League: 38
+  Champions League: 8
+  Club Friendlies: 6
+  EFL Cup: 5
+  FA Cup: 1
 
 تشيلسي: 48 matches (41 new)
-  https://www.fotmob.com/match/5199446\nClub Friendlies
-  https://www.fotmob.com/match/5199448\nClub Friendlies
-  https://www.fotmob.com/match/5406268\nClub Friendlies
-  https://www.fotmob.com/match/5739312\nClub Friendlies
-  https://www.fotmob.com/match/5739313\nClub Friendlies
-  https://www.fotmob.com/match/5795372\nPremier League
-  https://www.fotmob.com/match/5795427\nPremier League
-  https://www.fotmob.com/match/5795435\nPremier League
-  https://www.fotmob.com/match/5795447\nPremier League
-  https://www.fotmob.com/match/5795456\nPremier League
-  https://www.fotmob.com/match/5795467\nPremier League
-  https://www.fotmob.com/match/5795478\nPremier League
-  https://www.fotmob.com/match/5795487\nPremier League
-  https://www.fotmob.com/match/5795498\nPremier League
-  https://www.fotmob.com/match/5795514\nPremier League
-  https://www.fotmob.com/match/5795518\nPremier League
-  https://www.fotmob.com/match/5795533\nPremier League
-  https://www.fotmob.com/match/5795538\nPremier League
-  https://www.fotmob.com/match/5795548\nPremier League
-  https://www.fotmob.com/match/5795563\nPremier League
-  https://www.fotmob.com/match/5795569\nPremier League
-  https://www.fotmob.com/match/5795576\nPremier League
-  https://www.fotmob.com/match/5795591\nPremier League
-  https://www.fotmob.com/match/5795599\nPremier League
-  https://www.fotmob.com/match/5795607\nPremier League
+  Premier League: 38
+  Club Friendlies: 6
+  EFL Cup: 3
+  FA Cup: 1
 
 مان يونايتد: 54 matches (45 new)
-  https://www.fotmob.com/match/5449681\nClub Friendlies
-  https://www.fotmob.com/match/5449682\nClub Friendlies
-  https://www.fotmob.com/match/5449683\nClub Friendlies
-  https://www.fotmob.com/match/5449684\nClub Friendlies
-  https://www.fotmob.com/match/5449685\nClub Friendlies
-  https://www.fotmob.com/match/5739319\nClub Friendlies
-  https://www.fotmob.com/match/5795364\nPremier League
-  https://www.fotmob.com/match/5795432\nPremier League
-  https://www.fotmob.com/match/5795438\nPremier League
-  https://www.fotmob.com/match/5795452\nPremier League
-  https://www.fotmob.com/match/5795459\nPremier League
-  https://www.fotmob.com/match/5795473\nPremier League
-  https://www.fotmob.com/match/5795480\nPremier League
-  https://www.fotmob.com/match/5795493\nPremier League
-  https://www.fotmob.com/match/5795498\nPremier League
-  https://www.fotmob.com/match/5795512\nPremier League
-  https://www.fotmob.com/match/5795521\nPremier League
-  https://www.fotmob.com/match/5795532\nPremier League
-  https://www.fotmob.com/match/5795543\nPremier League
-  https://www.fotmob.com/match/5795551\nPremier League
-  https://www.fotmob.com/match/5795558\nPremier League
-  https://www.fotmob.com/match/5795566\nPremier League
-  https://www.fotmob.com/match/5795582\nPremier League
-  https://www.fotmob.com/match/5795592\nPremier League
-  https://www.fotmob.com/match/5795598\nPremier League
+  Premier League: 38
+  Champions League: 8
+  Club Friendlies: 6
+  EFL Cup: 1
+  FA Cup: 1
 
 توتنهام: 46 matches (34 new)
-  https://www.fotmob.com/match/5199447\nClub Friendlies
-  https://www.fotmob.com/match/5199448\nClub Friendlies
-  https://www.fotmob.com/match/5449688\nClub Friendlies
-  https://www.fotmob.com/match/5795368\nPremier League
-  https://www.fotmob.com/match/5795434\nPremier League
-  https://www.fotmob.com/match/5795444\nPremier League
-  https://www.fotmob.com/match/5795454\nPremier League
-  https://www.fotmob.com/match/5795464\nPremier League
-  https://www.fotmob.com/match/5795473\nPremier League
-  https://www.fotmob.com/match/5795484\nPremier League
-  https://www.fotmob.com/match/5795487\nPremier League
-  https://www.fotmob.com/match/5795504\nPremier League
-  https://www.fotmob.com/match/5795511\nPremier League
-  https://www.fotmob.com/match/5795524\nPremier League
-  https://www.fotmob.com/match/5795534\nPremier League
-  https://www.fotmob.com/match/5795544\nPremier League
-  https://www.fotmob.com/match/5795554\nPremier League
-  https://www.fotmob.com/match/5795560\nPremier League
-  https://www.fotmob.com/match/5795571\nPremier League
-  https://www.fotmob.com/match/5795584\nPremier League
-  https://www.fotmob.com/match/5795594\nPremier League
-  https://www.fotmob.com/match/5795602\nPremier League
-  https://www.fotmob.com/match/5795609\nPremier League
-  https://www.fotmob.com/match/5795624\nPremier League
-  https://www.fotmob.com/match/5795627\nPremier League
+  Premier League: 38
+  Club Friendlies: 5
+  EFL Cup: 2
+  FA Cup: 1
 
 برشلونة: 54 matches (53 new)
-  https://www.fotmob.com/match/1000025101\nCopa del Rey
-  https://www.fotmob.com/match/1000026252\nCopa del Rey
-  https://www.fotmob.com/match/5793366\nClub Friendlies
-  https://www.fotmob.com/match/5868016\nLaLiga
-  https://www.fotmob.com/match/5868024\nLaLiga
-  https://www.fotmob.com/match/5868034\nLaLiga
-  https://www.fotmob.com/match/5868049\nLaLiga
-  https://www.fotmob.com/match/5868054\nLaLiga
-  https://www.fotmob.com/match/5868066\nLaLiga
-  https://www.fotmob.com/match/5868078\nLaLiga
-  https://www.fotmob.com/match/5868084\nLaLiga
-  https://www.fotmob.com/match/5868091\nLaLiga
-  https://www.fotmob.com/match/5868105\nLaLiga
-  https://www.fotmob.com/match/5868115\nLaLiga
-  https://www.fotmob.com/match/5868121\nLaLiga
-  https://www.fotmob.com/match/5868133\nLaLiga
-  https://www.fotmob.com/match/5868143\nLaLiga
-  https://www.fotmob.com/match/5868154\nLaLiga
-  https://www.fotmob.com/match/5868167\nLaLiga
-  https://www.fotmob.com/match/5868175\nLaLiga
-  https://www.fotmob.com/match/5868183\nLaLiga
-  https://www.fotmob.com/match/5868197\nLaLiga
-  https://www.fotmob.com/match/5868204\nLaLiga
-  https://www.fotmob.com/match/5868211\nLaLiga
-  https://www.fotmob.com/match/5868224\nLaLiga
+  LaLiga: 38
+  Champions League: 8
+  Club Friendlies: 5
+  Copa del Rey: 2
+  Super Cup: 1
 
 يوفنتوس: 55 matches (54 new)
-  https://www.fotmob.com/match/5406268\nClub Friendlies
-  https://www.fotmob.com/match/5449692\nClub Friendlies
-  https://www.fotmob.com/match/5749643\nSerie A
-  https://www.fotmob.com/match/5749654\nSerie A
-  https://www.fotmob.com/match/5749667\nSerie A
-  https://www.fotmob.com/match/5749677\nSerie A
-  https://www.fotmob.com/match/5749685\nSerie A
-  https://www.fotmob.com/match/5749691\nSerie A
-  https://www.fotmob.com/match/5749705\nSerie A
-  https://www.fotmob.com/match/5749716\nSerie A
-  https://www.fotmob.com/match/5749724\nSerie A
-  https://www.fotmob.com/match/5749735\nSerie A
-  https://www.fotmob.com/match/5749742\nSerie A
-  https://www.fotmob.com/match/5749754\nSerie A
-  https://www.fotmob.com/match/5749762\nSerie A
-  https://www.fotmob.com/match/5749775\nSerie A
-  https://www.fotmob.com/match/5749784\nSerie A
-  https://www.fotmob.com/match/5749791\nSerie A
-  https://www.fotmob.com/match/5749801\nSerie A
-  https://www.fotmob.com/match/5749814\nSerie A
-  https://www.fotmob.com/match/5749825\nSerie A
-  https://www.fotmob.com/match/5749833\nSerie A
-  https://www.fotmob.com/match/5749847\nSerie A
-  https://www.fotmob.com/match/5749850\nSerie A
-  https://www.fotmob.com/match/5749866\nSerie A
+  Serie A: 38
+  Europa League: 8
+  Club Friendlies: 7
+  Coppa Italia: 2
 
 إنتر: 54 matches (49 new)
-  https://www.fotmob.com/match/5406269\nClub Friendlies
-  https://www.fotmob.com/match/5449691\nClub Friendlies
-  https://www.fotmob.com/match/5449692\nClub Friendlies
-  https://www.fotmob.com/match/5749645\nSerie A
-  https://www.fotmob.com/match/5749652\nSerie A
-  https://www.fotmob.com/match/5749666\nSerie A
-  https://www.fotmob.com/match/5749673\nSerie A
-  https://www.fotmob.com/match/5749681\nSerie A
-  https://www.fotmob.com/match/5749694\nSerie A
-  https://www.fotmob.com/match/5749702\nSerie A
-  https://www.fotmob.com/match/5749714\nSerie A
-  https://www.fotmob.com/match/5749729\nSerie A
-  https://www.fotmob.com/match/5749730\nSerie A
-  https://www.fotmob.com/match/5749744\nSerie A
-  https://www.fotmob.com/match/5749751\nSerie A
-  https://www.fotmob.com/match/5749764\nSerie A
-  https://www.fotmob.com/match/5749773\nSerie A
-  https://www.fotmob.com/match/5749783\nSerie A
-  https://www.fotmob.com/match/5749796\nSerie A
-  https://www.fotmob.com/match/5749805\nSerie A
-  https://www.fotmob.com/match/5749815\nSerie A
-  https://www.fotmob.com/match/5749825\nSerie A
-  https://www.fotmob.com/match/5749837\nSerie A
-  https://www.fotmob.com/match/5749846\nSerie A
-  https://www.fotmob.com/match/5749856\nSerie A
+  Serie A: 38
+  Champions League: 8
+  Club Friendlies: 5
+  Coppa Italia: 2
+  Super Cup: 1
 
 ميلان: 51 matches (44 new)
-  https://www.fotmob.com/match/5449691\nClub Friendlies
-  https://www.fotmob.com/match/5739312\nClub Friendlies
-  https://www.fotmob.com/match/5739319\nClub Friendlies
-  https://www.fotmob.com/match/5749647\nSerie A
-  https://www.fotmob.com/match/5749650\nSerie A
-  https://www.fotmob.com/match/5749667\nSerie A
-  https://www.fotmob.com/match/5749674\nSerie A
-  https://www.fotmob.com/match/5749680\nSerie A
-  https://www.fotmob.com/match/5749698\nSerie A
-  https://www.fotmob.com/match/5749700\nSerie A
-  https://www.fotmob.com/match/5749719\nSerie A
-  https://www.fotmob.com/match/5749720\nSerie A
-  https://www.fotmob.com/match/5749730\nSerie A
-  https://www.fotmob.com/match/5749743\nSerie A
-  https://www.fotmob.com/match/5749750\nSerie A
-  https://www.fotmob.com/match/5749761\nSerie A
-  https://www.fotmob.com/match/5749770\nSerie A
-  https://www.fotmob.com/match/5749787\nSerie A
-  https://www.fotmob.com/match/5749790\nSerie A
-  https://www.fotmob.com/match/5749806\nSerie A
-  https://www.fotmob.com/match/5749810\nSerie A
-  https://www.fotmob.com/match/5749820\nSerie A
-  https://www.fotmob.com/match/5749830\nSerie A
-  https://www.fotmob.com/match/5749844\nSerie A
-  https://www.fotmob.com/match/5749850\nSerie A
+  Serie A: 38
+  Europa League: 8
+  Club Friendlies: 4
+  Coppa Italia: 1
 
 SAMPLE:
 BEGIN:VEVENT
@@ -307,14 +85,8 @@ DTSTAMP:20261219T021744Z
 DTSTART:20270530T163000Z
 LOCATION:Stadio Mapei - Citta del Tricolore
 SEQUENCE:0
-SUMMARY:⚽️ Sassuolo - Inter
+SUMMARY:⚽️ Sassuolo - Inter | الدوري الإيطالي
 TRANSP:TRANSPARENT
 UID:5750019-8636@fotmob.com
 URL:https://www.fotmob.com/match/5750019
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚽️ Sassuolo - Inter starting in 15 minutes. Notifications can be turned off in calendar settings
-SUMMARY:⚽️ Sassuolo - Inter starting in 15 minutes
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
