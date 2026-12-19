@@ -232,7 +232,7 @@ open("report.txt", "w", encoding="utf-8").write(f"updated {now}\ntotal {len(even
 print(f"OK {len(events)} matches")
 
 # ---------------- Anime episodes calendar (anime.ics) ----------------
-ANIME = {21: "ون بيس", 195604: "بلاك كلوفر"}   # AniList media IDs → Arabic name
+ANIME = {21: "One Piece", 195604: "Black Clover 2nd Season"}   # AniList media IDs → title as on MyAnimeList
 ANILIST_USER = "Mo7tas"                          # shows in his AniList "Watching" list are added too
 
 def anilist(query, variables=None):
@@ -250,7 +250,7 @@ try:
         for l in lists:
             for e in l["entries"]:
                 m = e["media"]
-                ids.setdefault(m["id"], m["title"]["english"] or m["title"]["romaji"])
+                ids.setdefault(m["id"], m["title"]["romaji"] or m["title"]["english"])  # romaji = MAL style
     except Exception as e:
         print("anilist list failed", e)
     since = int((datetime.datetime.utcnow() - datetime.timedelta(days=30)).replace(tzinfo=datetime.timezone.utc).timestamp())
