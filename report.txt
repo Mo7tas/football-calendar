@@ -1,4 +1,4 @@
-updated 20261219T162851Z
+updated 20261219T172906Z
 total 713
 
 الاتحاد: 46 matches (46 new)
@@ -156,14 +156,14 @@ total 713
   UEFA Nations League A Qualification: 2
   World Cup: 1
 
-CHANNELS: {"5795572": "beIN SPORTS 1", "5795571": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / TOD TV / Supersport Premiere League / SuperSport Máximo 2 / DAZN Spain / DStv Now / Disney+ Premium / Idman TV", "5868175": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / TOD TV / Supersport Laliga / DAZN France / FanCode / DStv Now / Disney+ Premium / Idman TV", "5795566": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / Canal+ Live 1 / TOD TV / Supersport Premiere League / SuperSport Máximo 2 / DAZN Spain / DAZN France / DStv Now", "5795569": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / Canal+ Live 1 / TOD TV / Supersport Premiere League / SuperSport Máximo 1 / SuperSport Máximo 2 / DAZN Spain / DStv Now", "5970157": "ثمانية", "5749791": "stc tv / starzplay / شاشا / Arena 2 Premium / Tring Sport 1 HD / الرابعة الرياضية / DAZN Spain / DAZN France / ZSPORT 1 / Moja TV / Disney+ Premium", "5749790": "stc tv / starzplay / شاشا / Arena 2 Premium / Tring Sport 1 HD / الرابعة الرياضية / DAZN Spain / DAZN France / Moja TV / Disney+ Premium"}
+CHANNELS: {"5795572": "beIN SPORTS 1", "5970157": "ثمانية", "5795566": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / Canal+ Live 1 / TOD TV / Supersport Premiere League / SuperSport Máximo 2 / DAZN Spain / DAZN France / DStv Now", "5795571": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / TOD TV / Supersport Premiere League / SuperSport Máximo 2 / DAZN Spain / DStv Now / Disney+ Premium / Idman TV", "5795569": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / Canal+ Live 1 / TOD TV / Supersport Premiere League / SuperSport Máximo 1 / SuperSport Máximo 2 / DAZN Spain / DStv Now", "5868175": "beIN Sports Mena 1 / beIN Sports ENG 1 / beIN SPORTS CONNECT / TOD TV / Supersport Laliga / DAZN France / FanCode / DStv Now / Disney+ Premium / Idman TV", "5749791": "stc tv / starzplay / شاشا / Arena 2 Premium / Tring Sport 1 HD / الرابعة الرياضية / DAZN Spain / DAZN France / ZSPORT 1 / Moja TV / Disney+ Premium"}
 
 SAMPLE:
 BEGIN:VEVENT
 CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/5498692\nAsian Cup Grp. A
 DTEND:20280102T190000Z
-DTSTAMP:20261219T091924Z
+DTSTAMP:20261219T172905Z
 DTSTART:20280102T170000Z
 LOCATION:King Abdullah Sports City
 SEQUENCE:0
