@@ -163,7 +163,7 @@ URL = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
 # ---------------- Arabic team names ----------------
 NAMES_AR = {
     # Saudi
-    "Al Ittihad": "الاتحاد", "Al-Ittihad": "الاتحاد", "Al Hilal": "الهلال", "Al Nassr": "النصر",
+    "Al Ittihad": "الاتحاد", "Al-Ittihad": "الاتحاد", "Al Hilal": "الهلال", "Al Nassr": "النصر", "Al Ahly": "الأهلي المصري", "Al Ain": "العين", "Al Sadd": "السد", "Al Gharafa": "الغرافة", "Al Wasl": "الوصل", "Shabab Al Ahli": "شباب الأهلي", "Al Wahda": "الوحدة الإماراتي", "Al Duhail": "الدحيل", "Al Rayyan": "الريان", "Al Shamal": "الشمال", "Sharjah": "الشارقة", "Al Shorta": "الشرطة", "Al Jazira": "الجزيرة",
     "Al Ahli": "الأهلي", "Al-Ahli": "الأهلي", "Al Ahli Jeddah": "الأهلي", "Al Shabab": "الشباب", "Al Qadsiah": "القادسية",
     "Al Qadisiyah": "القادسية", "Al Taawoun": "التعاون", "Al Ettifaq": "الاتفاق", "Al Fateh": "الفتح",
     "Al Fayha": "الفيحاء", "Al Feiha": "الفيحاء", "Al Khaleej": "الخليج", "Al Riyadh": "الرياض",
@@ -251,53 +251,69 @@ def _clean_ar(label):
     return label.strip()
 
 def wikidata_ar(name, national):
-    if _lookups[0] >= 200:
+    if _lookups[0] >= 250:
         return None
     _lookups[0] += 1
-    q = name + (" national football team" if national else "")
-    res = _wd({"action": "wbsearchentities", "search": q, "language": "en", "type": "item", "limit": 7})
-    cands = [s["id"] for s in res.get("search", [])
-             if re.search(r"football|soccer", s.get("description", ""), re.I)
-             and not re.search(r"women|under-\d|U-?\d\d|youth|reserve|season|stadium|player|futsal", s.get("description", "") + s.get("label", ""), re.I)]
+    cls = "Q6979593" if national else "Q476028"   # national football team / association football club
+    res = _wd({"action": "query", "list": "search", "srlimit": 5, "srnamespace": 0,
+               "srsearch": f'{name} haswbstatement:P31={cls}'})
+    cands = [h["title"] for h in res.get("query", {}).get("search", [])]
     if not cands:
         return None
-    ents = _wd({"action": "wbgetentities", "ids": "|".join(cands[:5]), "props": "labels", "languages": "ar"})["entities"]
-    for i in cands[:5]:
-        lab = ents.get(i, {}).get("labels", {}).get("ar", {}).get("value")
+    ents = _wd({"action": "wbgetentities", "ids": "|".join(cands), "props": "labels|descriptions",
+                "languages": "ar|en"})["entities"]
+    for i in cands:
+        e = ents.get(i, {})
+        d = e.get("descriptions", {}).get("en", {}).get("value", "") + e.get("labels", {}).get("en", {}).get("value", "")
+        if re.search(r"women|under-\d|U-?\d\d|youth|reserve|futsal|beach|\bII\b|\bB\b", d, re.I):
+            continue
+        lab = e.get("labels", {}).get("ar", {}).get("value")
         if lab:
             return _clean_ar(lab)
     return None
 
+def _variants(name):
+    v = [name]
+    n2 = re.sub(r"^(FC|AFC|SC|CF|AC|SSC|US|AS)\s+|\s+(FC|AFC|SC|CF|FK|SK|FF|SFC|Club)$", "", name).strip()
+    v += [n2, n2.replace("-", " "), name.replace("-", " ")]
+    return [x for i, x in enumerate(v) if x and x not in v[:i]]
+
 def team_ar(name, national):
     name = name.strip()
-    if name in NAMES_AR:
-        return NAMES_AR[name]
-    if name in NAMES_CACHE_D:
-        return NAMES_CACHE_D[name] or name
+    for v in _variants(name):
+        if v in NAMES_AR:
+            return NAMES_AR[v]
+    if NAMES_CACHE_D.get(name):
+        return NAMES_CACHE_D[name]
     try:
-        ar = wikidata_ar(name, national)
+        ar = wikidata_ar(_variants(name)[1] if len(_variants(name)) > 1 else name, national)
     except Exception as e:
         print("wikidata failed", name, e)
         return name
-    if ar is not None or _lookups[0] < 200:
-        NAMES_CACHE_D[name] = ar or ""
+    NAMES_CACHE_D[name] = ar or ""
     return ar or name
 
 NATIONAL_IDS = {7795, 8256, 6706, 6723, 8491, 6720, 8570, 8361, 8204, 6708, 8263, 10155}
 _untranslated = set()
 
+_LEAD = re.compile(r"^([^\w]*)(.*)$", re.U)
+
 def arabize_summary(ev, national):
     def rep(mm):
         body = mm.group(1)
-        m2 = re.match(r"^(⚽️?\s*)(.+?)\s+-\s+(.+?)(\s*\(\d+-\d+\))?$", body)
+        m2 = re.match(r"^(.+?)\s+-\s+(.+?)(\s*\(\d+-\d+\))?\s*$", body)
         if not m2:
             return mm.group(0)
-        pre, a, b, score = m2.group(1), m2.group(2), m2.group(3), m2.group(4) or ""
-        a2, b2 = team_ar(a, national), team_ar(b, national)
-        for o, n in ((a, a2), (b, b2)):
-            if o.strip() == n:
-                _untranslated.add(o.strip())
-        return "SUMMARY:" + pre + a2 + " - " + b2 + score.replace("  ", " ")
+        sides = []
+        for side in (m2.group(1), m2.group(2)):
+            pre, nm = _LEAD.match(side).groups()
+            nm = nm.strip()
+            ar = team_ar(nm, national)
+            if ar == nm:
+                _untranslated.add(nm)
+            sides.append(pre + ar)
+        score = (m2.group(3) or "").strip()
+        return "SUMMARY:" + sides[0] + " - " + sides[1] + (" " + score if score else "")
     return re.sub(r"^SUMMARY:(.*?)$", rep, ev, count=1, flags=re.M)
 
 
