@@ -1,5 +1,5 @@
 """Merge FotMob team calendars into one calendar (matches.ics)."""
-import re, sys, os, json, urllib.request, datetime
+import re, sys, os, json, urllib.request, urllib.parse, datetime
 
 TEAMS = {
     "الاتحاد": 8577,
@@ -160,6 +160,147 @@ def find_channel(team, start_utc):
 
 URL = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
 
+# ---------------- Arabic team names ----------------
+NAMES_AR = {
+    # Saudi
+    "Al Ittihad": "الاتحاد", "Al-Ittihad": "الاتحاد", "Al Hilal": "الهلال", "Al Nassr": "النصر",
+    "Al Ahli": "الأهلي", "Al-Ahli": "الأهلي", "Al Ahli Jeddah": "الأهلي", "Al Shabab": "الشباب", "Al Qadsiah": "القادسية",
+    "Al Qadisiyah": "القادسية", "Al Taawoun": "التعاون", "Al Ettifaq": "الاتفاق", "Al Fateh": "الفتح",
+    "Al Fayha": "الفيحاء", "Al Feiha": "الفيحاء", "Al Khaleej": "الخليج", "Al Riyadh": "الرياض",
+    "Al Okhdood": "الأخدود", "Al Akhdoud": "الأخدود", "Al Kholood": "الخلود", "Al Hazem": "الحزم",
+    "Al Hazm": "الحزم", "Damac": "ضمك", "Dhamk": "ضمك", "Neom": "نيوم", "NEOM": "نيوم", "Al Najma": "النجمة",
+    "Al Wehda": "الوحدة", "Al Raed": "الرائد", "Abha": "أبها", "Al Orobah": "العروبة", "Al Tai": "الطائي",
+    "Al Batin": "الباطن", "Al Jabalain": "الجبلين", "Al Zulfi": "الزلفي", "Al Diriyah": "الدرعية",
+    "Al Ula": "العلا", "Al Arabi": "العربي", "Al Jandal": "الجندل", "Al Bukiryah": "البكيرية", "Al Adalah": "العدالة",
+    "Jeddah": "جدة", "Al Faisaly": "الفيصلي", "Ohod": "أحد", "Al Ain": "العين",
+    # England
+    "Manchester City": "مانشستر سيتي", "Arsenal": "آرسنال", "Liverpool": "ليفربول", "Chelsea": "تشيلسي",
+    "Manchester United": "مانشستر يونايتد", "Tottenham Hotspur": "توتنهام", "Tottenham": "توتنهام",
+    "Newcastle United": "نيوكاسل", "Aston Villa": "أستون فيلا", "Brighton & Hove Albion": "برايتون",
+    "West Ham United": "وست هام", "Everton": "إيفرتون", "Fulham": "فولهام", "Brentford": "برينتفورد",
+    "Crystal Palace": "كريستال بالاس", "Wolverhampton Wanderers": "وولفرهامبتون", "Bournemouth": "بورنموث",
+    "AFC Bournemouth": "بورنموث", "Nottingham Forest": "نوتنغهام فورست", "Leeds United": "ليدز يونايتد",
+    "Burnley": "بيرنلي", "Sunderland": "سندرلاند", "Leicester City": "ليستر سيتي", "Southampton": "ساوثهامبتون",
+    "Ipswich Town": "إيبسويتش", "Hull City": "هال سيتي", "Sheffield United": "شيفيلد يونايتد",
+    "Norwich City": "نوريتش", "Watford": "واتفورد", "Middlesbrough": "ميدلزبره", "Coventry City": "كوفنتري",
+    "West Bromwich Albion": "وست بروميتش",
+    # Spain
+    "Barcelona": "برشلونة", "Real Madrid": "ريال مدريد", "Atletico Madrid": "أتلتيكو مدريد",
+    "Atlético Madrid": "أتلتيكو مدريد", "Sevilla": "إشبيلية", "Real Sociedad": "ريال سوسيداد",
+    "Real Betis": "ريال بيتيس", "Villarreal": "فياريال", "Athletic Club": "أتلتيك بيلباو", "Valencia": "فالنسيا",
+    "Celta Vigo": "سيلتا فيغو", "Getafe": "خيتافي", "Osasuna": "أوساسونا", "Girona": "جيرونا",
+    "Mallorca": "مايوركا", "Rayo Vallecano": "رايو فاليكانو", "Alavés": "ألافيس", "Alaves": "ألافيس",
+    "Espanyol": "إسبانيول", "Elche": "إلتشي", "Levante": "ليفانتي", "Real Oviedo": "ريال أوفييدو",
+    "Las Palmas": "لاس بالماس", "Leganés": "ليغانيس", "Real Valladolid": "بلد الوليد",
+    # Italy
+    "Juventus": "يوفنتوس", "Inter": "إنتر", "Milan": "ميلان", "AC Milan": "ميلان", "Napoli": "نابولي",
+    "Roma": "روما", "Lazio": "لاتسيو", "Atalanta": "أتالانتا", "Fiorentina": "فيورنتينا", "Bologna": "بولونيا",
+    "Torino": "تورينو", "Como": "كومو", "Udinese": "أودينيزي", "Genoa": "جنوى", "Cagliari": "كالياري",
+    "Lecce": "ليتشي", "Parma": "بارما", "Verona": "فيرونا", "Hellas Verona": "فيرونا", "Sassuolo": "ساسولو",
+    "Cremonese": "كريمونيزي", "Pisa": "بيزا", "Empoli": "إمبولي", "Monza": "مونزا", "Venezia": "فينيسيا",
+    # others
+    "Bayern München": "بايرن ميونخ", "Bayern Munich": "بايرن ميونخ", "Borussia Dortmund": "بوروسيا دورتموند",
+    "Bayer Leverkusen": "باير ليفركوزن", "RB Leipzig": "لايبزيغ", "Paris Saint-Germain": "باريس سان جيرمان",
+    "PSG": "باريس سان جيرمان", "Marseille": "مارسيليا", "Monaco": "موناكو", "Benfica": "بنفيكا",
+    "FC Porto": "بورتو", "Porto": "بورتو", "Sporting CP": "سبورتينغ لشبونة", "Ajax": "أياكس", "PSV": "آيندهوفن",
+    "PSV Eindhoven": "آيندهوفن", "Feyenoord": "فينورد", "Celtic": "سيلتيك", "Galatasaray": "غلطة سراي",
+    "Fenerbahce": "فنربخشة", "Fenerbahçe": "فنربخشة", "Club Brugge": "كلوب بروج",
+    # national teams
+    "Saudi Arabia": "السعودية", "Brazil": "البرازيل", "Argentina": "الأرجنتين", "France": "فرنسا",
+    "England": "إنجلترا", "Spain": "إسبانيا", "Germany": "ألمانيا", "Portugal": "البرتغال", "Italy": "إيطاليا",
+    "Netherlands": "هولندا", "Belgium": "بلجيكا", "Croatia": "كرواتيا", "Morocco": "المغرب", "Egypt": "مصر",
+    "Qatar": "قطر", "Japan": "اليابان", "South Korea": "كوريا الجنوبية", "Korea Republic": "كوريا الجنوبية",
+    "Australia": "أستراليا", "Iran": "إيران", "Iraq": "العراق", "Jordan": "الأردن", "United Arab Emirates": "الإمارات",
+    "UAE": "الإمارات", "Oman": "عمان", "Kuwait": "الكويت", "Bahrain": "البحرين", "Yemen": "اليمن",
+    "Palestine": "فلسطين", "Syria": "سوريا", "Lebanon": "لبنان", "Algeria": "الجزائر", "Tunisia": "تونس",
+    "USA": "أمريكا", "United States": "أمريكا", "Mexico": "المكسيك", "Canada": "كندا", "Uruguay": "الأوروغواي",
+    "Colombia": "كولومبيا", "Chile": "تشيلي", "Peru": "بيرو", "Ecuador": "الإكوادور", "Paraguay": "باراغواي",
+    "Bolivia": "بوليفيا", "Venezuela": "فنزويلا", "Switzerland": "سويسرا", "Austria": "النمسا", "Denmark": "الدنمارك",
+    "Poland": "بولندا", "Scotland": "اسكتلندا", "Wales": "ويلز", "Norway": "النرويج", "Sweden": "السويد",
+    "Serbia": "صربيا", "Turkey": "تركيا", "Türkiye": "تركيا", "Ukraine": "أوكرانيا", "Czechia": "التشيك",
+    "Hungary": "المجر", "Greece": "اليونان", "Senegal": "السنغال", "Nigeria": "نيجيريا", "Ghana": "غانا",
+    "Cameroon": "الكاميرون", "Ivory Coast": "كوت ديفوار", "Uzbekistan": "أوزبكستان", "China": "الصين",
+    "Indonesia": "إندونيسيا", "Slovenia": "سلوفينيا", "Slovakia": "سلوفاكيا", "Ireland": "أيرلندا",
+    "Northern Ireland": "أيرلندا الشمالية", "Iceland": "آيسلندا", "Finland": "فنلندا", "Romania": "رومانيا",
+    "Bosnia and Herzegovina": "البوسنة والهرسك", "Albania": "ألبانيا", "Georgia": "جورجيا", "Israel": "إسرائيل",
+    "Kosovo": "كوسوفو", "Montenegro": "الجبل الأسود", "Luxembourg": "لوكسمبورغ", "Liechtenstein": "ليختنشتاين",
+    "Gibraltar": "جبل طارق", "Malta": "مالطا", "Cyprus": "قبرص", "Estonia": "إستونيا", "Latvia": "لاتفيا",
+    "Lithuania": "ليتوانيا", "Belarus": "بيلاروسيا", "Moldova": "مولدوفا", "Armenia": "أرمينيا",
+    "Azerbaijan": "أذربيجان", "Kazakhstan": "كازاخستان", "Faroe Islands": "جزر فارو", "Andorra": "أندورا",
+    "San Marino": "سان مارينو", "North Macedonia": "مقدونيا الشمالية", "Bulgaria": "بلغاريا",
+    "South Africa": "جنوب أفريقيا", "New Zealand": "نيوزيلندا", "Haiti": "هايتي", "Curaçao": "كوراساو",
+    "Cape Verde": "الرأس الأخضر", "Panama": "بنما", "Jamaica": "جامايكا", "Costa Rica": "كوستاريكا",
+}
+NAMES_CACHE = "names_ar.json"
+try:
+    NAMES_CACHE_D = json.load(open(NAMES_CACHE, encoding="utf-8"))
+except Exception:
+    NAMES_CACHE_D = {}
+_lookups = [0]
+
+def _wd(params):
+    url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(dict(params, format="json"))
+    req = urllib.request.Request(url, headers={"User-Agent": "Mo7tas-football-calendar/1.0 (github.com/Mo7tas)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode())
+
+def _clean_ar(label):
+    label = re.sub(r"\s*\(.*?\)", "", label)
+    label = re.sub(r"\s*(لكرة القدم|لكره القدم)\s*$", "", label)
+    label = re.sub(r"^(نادي|منتخب)\s+", "", label)
+    return label.strip()
+
+def wikidata_ar(name, national):
+    if _lookups[0] >= 200:
+        return None
+    _lookups[0] += 1
+    q = name + (" national football team" if national else "")
+    res = _wd({"action": "wbsearchentities", "search": q, "language": "en", "type": "item", "limit": 7})
+    cands = [s["id"] for s in res.get("search", [])
+             if re.search(r"football|soccer", s.get("description", ""), re.I)
+             and not re.search(r"women|under-\d|U-?\d\d|youth|reserve|season|stadium|player|futsal", s.get("description", "") + s.get("label", ""), re.I)]
+    if not cands:
+        return None
+    ents = _wd({"action": "wbgetentities", "ids": "|".join(cands[:5]), "props": "labels", "languages": "ar"})["entities"]
+    for i in cands[:5]:
+        lab = ents.get(i, {}).get("labels", {}).get("ar", {}).get("value")
+        if lab:
+            return _clean_ar(lab)
+    return None
+
+def team_ar(name, national):
+    name = name.strip()
+    if name in NAMES_AR:
+        return NAMES_AR[name]
+    if name in NAMES_CACHE_D:
+        return NAMES_CACHE_D[name] or name
+    try:
+        ar = wikidata_ar(name, national)
+    except Exception as e:
+        print("wikidata failed", name, e)
+        return name
+    if ar is not None or _lookups[0] < 200:
+        NAMES_CACHE_D[name] = ar or ""
+    return ar or name
+
+NATIONAL_IDS = {7795, 8256, 6706, 6723, 8491, 6720, 8570, 8361, 8204, 6708, 8263, 10155}
+_untranslated = set()
+
+def arabize_summary(ev, national):
+    def rep(mm):
+        body = mm.group(1)
+        m2 = re.match(r"^(⚽️?\s*)(.+?)\s+-\s+(.+?)(\s*\(\d+-\d+\))?$", body)
+        if not m2:
+            return mm.group(0)
+        pre, a, b, score = m2.group(1), m2.group(2), m2.group(3), m2.group(4) or ""
+        a2, b2 = team_ar(a, national), team_ar(b, national)
+        for o, n in ((a, a2), (b, b2)):
+            if o.strip() == n:
+                _untranslated.add(o.strip())
+        return "SUMMARY:" + pre + a2 + " - " + b2 + score.replace("  ", " ")
+    return re.sub(r"^SUMMARY:(.*?)$", rep, ev, count=1, flags=re.M)
+
+
 def fetch(url):
     try:
         return _fetch(url)
@@ -221,6 +362,7 @@ for team, tid in TEAMS.items():
             if got:
                 CH[key] = got
         tv = CH.get(key) or network(comp)
+        ev = arabize_summary(ev, tid in NATIONAL_IDS)
         if comp:
             ar = COMP_AR.get(comp)
             if ar is None:  # e.g. "World Cup Grp. H", "UEFA Nations League A Grp. 1"
@@ -246,7 +388,8 @@ out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mo7tas//football//AR",
 out += [ev for _, ev in events]
 out.append("END:VCALENDAR")
 open("matches.ics", "w", encoding="utf-8", newline="\r\n").write("\n".join(out) + "\n")
-open("report.txt", "w", encoding="utf-8").write(f"updated {now}\ntotal {len(events)}\n\n" + "\n\n".join(report) + "\n\nCHANNELS: " + json.dumps(CH, ensure_ascii=False) + "\n\nSAMPLE:\n" + (events[-1][1] if events else ""))
+json.dump(NAMES_CACHE_D, open(NAMES_CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+open("report.txt", "w", encoding="utf-8").write(f"updated {now}\ntotal {len(events)}\n\n" + "\n\n".join(report) + "\n\nUNTRANSLATED: " + ", ".join(sorted(_untranslated)) + "\n\nCHANNELS: " + json.dumps(CH, ensure_ascii=False) + "\n\nSAMPLE:\n" + (events[-1][1] if events else ""))
 print(f"OK {len(events)} matches")
 
 # ---------------- Anime episodes calendar (anime.ics) ----------------
