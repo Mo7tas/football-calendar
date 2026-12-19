@@ -1,4 +1,4 @@
-updated 20261219T173822Z
+updated 20261219T174803Z
 total 713
 
 الاتحاد: 46 matches (46 new)
@@ -156,14 +156,16 @@ total 713
   UEFA Nations League A Qualification: 2
   World Cup: 1
 
-CHANNELS: {"5795572": "beIN SPORTS 1", "5970157": "ثمانية", "5795566": "beIN SPORTS 1 / TOD TV", "5795571": "beIN SPORTS 1", "5795569": "beIN SPORTS 1 / TOD TV", "5868175": "beIN SPORTS 1 / TOD TV", "5749791": "stc tv / STARZPLAY", "5749790": "STARZPLAY"}
+UNTRANSLATED: AEK Athens, AZ Alkmaar, Al Ahly SC, Al Fateh FC, Al-Ain, Al-Ettifaq, Al-Faisaly, Al-Gharafa, Al-Sadd, Al-Shamal, Al-Taawoun, Al-Wasl, Ararat Armenia, Auckland FC, Basel, Birmingham City, Bradford City, Charlton Athletic, Deportivo A Coruña, Deportivo Alavés, Exeter City, Fleetwood Town, Frosinone, Hoffenheim, Johor Darul Ta'zim, K-League All Stars, Karlsruher SC, LASK, Lens, Levski Sofia, Lille, Luton Town, Mansfield Town, Milton Keynes Dons, NEC Nijmegen, Neftchi Fargona, Neom SC, Nice, Olympiacos, Omonia Nicosia, Pakhtakor Tashkent, Palermo, Racing Santander, Real Zaragoza, Rennes, Roma/Hellas Verona, Rosenborg, Sabah FK, Salzburg, Shabab Al-Ahli Dubai FC, Shakhtar Donetsk, Slavia Prague, Slovan Bratislava, Sporting Gijón, Standard Liège, Sydney FC, VfB Stuttgart, Western Sydney Wanderers FC, Wrexham
+
+CHANNELS: {"5795572": "beIN SPORTS 1", "5795571": "beIN SPORTS 1", "5970157": "ثمانية", "5795566": "beIN SPORTS 1 / TOD TV", "5795569": "beIN SPORTS 1 / TOD TV", "5868175": "beIN SPORTS 1 / TOD TV", "5749791": "stc tv / STARZPLAY"}
 
 SAMPLE:
 BEGIN:VEVENT
 CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/5498692\nAsian Cup Grp. A
 DTEND:20280102T190000Z
-DTSTAMP:20261219T173820Z
+DTSTAMP:20261219T172905Z
 DTSTART:20280102T170000Z
 LOCATION:King Abdullah Sports City
 SEQUENCE:0
