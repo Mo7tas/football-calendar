@@ -232,7 +232,7 @@ NAMES_AR = {
     "Queens Park Rangers": "كوينز بارك رينجرز", "Portsmouth": "بورتسموث", "Oxford United": "أكسفورد يونايتد",
     "Plymouth Argyle": "بليموث", "Sheffield Wednesday": "شيفيلد وينزداي", "Wycombe Wanderers": "ويكومب",
     "Doncaster Rovers": "دونكاستر", "Salford City": "سالفورد سيتي", "Grimsby Town": "غريمسبي",
-    "Rangers": "رينجرز", "Napoli ": "نابولي",
+    "Rangers": "رينجرز", "Europa": "سي إي يوروبا", "CE Europa": "سي إي يوروبا", "Napoli ": "نابولي",
     # national teams
     "Saudi Arabia": "السعودية", "Brazil": "البرازيل", "Argentina": "الأرجنتين", "France": "فرنسا",
     "England": "إنجلترا", "Spain": "إسبانيا", "Germany": "ألمانيا", "Portugal": "البرتغال", "Italy": "إيطاليا",
