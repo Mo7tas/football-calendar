@@ -1,5 +1,5 @@
-updated 20261220T122650Z
-total 713
+updated 20261220T183618Z
+total 763
 
 الاتحاد: 46 matches (46 new)
   Saudi Pro League: 34
@@ -57,13 +57,20 @@ total 713
   Copa del Rey: 2
   Super Cup: 1
 
+ريال مدريد: 54 matches (51 new)
+  LaLiga: 38
+  Champions League: 8
+  Club Friendlies: 5
+  Copa del Rey: 2
+  Super Cup: 1
+
 يوفنتوس: 55 matches (54 new)
   Serie A: 38
   Europa League: 8
   Club Friendlies: 7
   Coppa Italia: 2
 
-إنتر: 54 matches (49 new)
+إنتر: 54 matches (48 new)
   Serie A: 38
   Champions League: 8
   Club Friendlies: 5
@@ -158,14 +165,14 @@ total 713
 
 UNTRANSLATED: 
 
-CHANNELS: {"5795572": "beIN SPORTS 1", "5795571": "beIN SPORTS 1", "5868175": "beIN SPORTS 1", "6400772": "MBC Action / MBC Shahid / MBC 1", "5970157": "ثمانية", "5795566": "beIN SPORTS 1 / TOD TV", "5795569": "beIN SPORTS 1 / TOD TV"}
+CHANNELS: {"5795572": "beIN SPORTS 1", "5795571": "beIN SPORTS 1", "5868175": "beIN SPORTS 1", "6400772": "MBC Action / MBC Shahid / MBC 1", "5970157": "ثمانية", "5795566": "beIN SPORTS 1", "5795569": "beIN SPORTS 1 / TOD TV", "5868174": "beIN SPORTS 1 / TOD TV"}
 
 SAMPLE:
 BEGIN:VEVENT
 CLASS:PUBLIC
 DESCRIPTION:https://www.fotmob.com/match/5498692\nAsian Cup Grp. A
 DTEND:20280102T190000Z
-DTSTAMP:20261219T091924Z
+DTSTAMP:20261220T050959Z
 DTSTART:20280102T170000Z
 LOCATION:King Abdullah Sports City
 SEQUENCE:0
