@@ -519,7 +519,9 @@ try:
                    f"DTSTAMP:{datetime.datetime.utcnow():%Y%m%dT%H%M%SZ}",
                    f"DTSTART:{utc:%Y%m%dT%H%M00Z}",
                    f"DTEND:{utc + datetime.timedelta(minutes=dur):%Y%m%dT%H%M00Z}",
-                   f"SUMMARY:🕌 {name}", "LOCATION:جدة", "TRANSP:TRANSPARENT", "END:VEVENT"]
+                   f"SUMMARY:🕌 {name}", "LOCATION:جدة", "TRANSP:TRANSPARENT",
+                   "BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{name} بعد ٥ دقائق", "TRIGGER:-PT5M", "END:VALARM",
+                   "END:VEVENT"]
             n += 1
     pl.append("END:VCALENDAR")
     if n:
