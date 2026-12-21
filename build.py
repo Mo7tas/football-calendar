@@ -483,3 +483,47 @@ try:
     print(f"anime OK {len(nodes)} episodes, shows: {ids}")
 except Exception as e:
     print("anime failed", e)
+
+# ---------------- Prayer times calendar (prayer.ics) — Jeddah, Umm al-Qura ----------------
+try:
+    PRAYERS = [("Fajr", "الفجر"), ("Sunrise", "الشروق"), ("Dhuhr", "الظهر"), ("Asr", "العصر"),
+               ("Maghrib", "المغرب"), ("Isha", "العشاء")]
+    today = datetime.datetime.utcnow() + datetime.timedelta(hours=3)
+    months = []
+    y, m = today.year, today.month
+    for _ in range(3):
+        months.append((y, m))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    days = []
+    for y, m in months:
+        url = (f"https://api.aladhan.com/v1/calendarByCity/{y}/{m}"
+               "?city=Jeddah&country=Saudi%20Arabia&method=4")
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            days += json.loads(r.read().decode())["data"]
+    pl = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mo7tas//prayer//AR", "CALSCALE:GREGORIAN",
+          "METHOD:PUBLISH", "X-WR-CALNAME:🕌 أوقات الصلاة", "X-WR-TIMEZONE:Asia/Riyadh",
+          "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
+    n = 0
+    for d in days:
+        g = datetime.datetime.strptime(d["date"]["gregorian"]["date"], "%d-%m-%Y")
+        if g.date() < today.date() - datetime.timedelta(days=1):
+            continue
+        for key, ar in PRAYERS:
+            hh, mm = re.match(r"(\d+):(\d+)", d["timings"][key]).groups()
+            local = g.replace(hour=int(hh), minute=int(mm))
+            utc = local - datetime.timedelta(hours=3)
+            name = "الجمعة" if key == "Dhuhr" and g.weekday() == 4 else ar
+            dur = 10 if key == "Sunrise" else 20
+            pl += ["BEGIN:VEVENT", f"UID:prayer-{g:%Y%m%d}-{key}@mo7tas",
+                   f"DTSTAMP:{datetime.datetime.utcnow():%Y%m%dT%H%M%SZ}",
+                   f"DTSTART:{utc:%Y%m%dT%H%M00Z}",
+                   f"DTEND:{utc + datetime.timedelta(minutes=dur):%Y%m%dT%H%M00Z}",
+                   f"SUMMARY:🕌 {name}", "LOCATION:جدة", "TRANSP:TRANSPARENT", "END:VEVENT"]
+            n += 1
+    pl.append("END:VCALENDAR")
+    if n:
+        open("prayer.ics", "w", encoding="utf-8", newline="\r\n").write("\n".join(pl) + "\n")
+    print(f"prayer OK {n}")
+except Exception as e:
+    print("prayer failed", e)
