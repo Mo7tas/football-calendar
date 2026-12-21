@@ -486,7 +486,7 @@ except Exception as e:
 
 # ---------------- Prayer times calendar (prayer.ics) — Jeddah, Umm al-Qura ----------------
 try:
-    PRAYERS = [("Fajr", "الفجر"), ("Sunrise", "الشروق"), ("Dhuhr", "الظهر"), ("Asr", "العصر"),
+    PRAYERS = [("Fajr", "الفجر"), ("Dhuhr", "الظهر"), ("Asr", "العصر"),
                ("Maghrib", "المغرب"), ("Isha", "العشاء")]
     today = datetime.datetime.utcnow() + datetime.timedelta(hours=3)
     months = []
