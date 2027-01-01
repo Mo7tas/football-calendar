@@ -1,5 +1,5 @@
-updated 20270101T070156Z
-total 763
+updated 20270101T195625Z
+total 765
 
 الاتحاد: 46 matches (46 new)
   Saudi Pro League: 34
@@ -90,8 +90,8 @@ total 763
   Asian Cup Grp. A: 3
   Gulf Cup: 2
 
-البرازيل: 14 matches (14 new)
-  Friendlies: 9
+البرازيل: 16 matches (16 new)
+  Friendlies: 11
   World Cup Grp. C: 3
   World Cup: 2
 
